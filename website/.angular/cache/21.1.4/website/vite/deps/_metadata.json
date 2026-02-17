@@ -1,0 +1,70 @@
+{
+  "hash": "2d3adbc9",
+  "configHash": "7bacadc2",
+  "lockfileHash": "b996afb6",
+  "browserHash": "c63a2f84",
+  "optimized": {
+    "@angular/common/http": {
+      "src": "../../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "e40e8f42",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "e3415d7f",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "0d80df7c",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "9a612b81",
+      "needsInterop": false
+    },
+    "@ng-icons/core": {
+      "src": "../../../../../../../node_modules/@ng-icons/core/fesm2022/ng-icons-core.mjs",
+      "file": "@ng-icons_core.js",
+      "fileHash": "a8a82df7",
+      "needsInterop": false
+    },
+    "@ng-icons/lucide": {
+      "src": "../../../../../../../node_modules/@ng-icons/lucide/fesm2022/ng-icons-lucide.mjs",
+      "file": "@ng-icons_lucide.js",
+      "fileHash": "9c97f1da",
+      "needsInterop": false
+    },
+    "ngx-markdown": {
+      "src": "../../../../../../../node_modules/ngx-markdown/fesm2022/ngx-markdown.mjs",
+      "file": "ngx-markdown.js",
+      "fileHash": "f9822d39",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-3P4OZTQ3": {
+      "file": "chunk-3P4OZTQ3.js"
+    },
+    "chunk-3FIHZZ3U": {
+      "file": "chunk-3FIHZZ3U.js"
+    },
+    "chunk-QMYHRI2F": {
+      "file": "chunk-QMYHRI2F.js"
+    },
+    "chunk-BDVH55WB": {
+      "file": "chunk-BDVH55WB.js"
+    },
+    "chunk-VUNTEYGF": {
+      "file": "chunk-VUNTEYGF.js"
+    },
+    "chunk-GOMI4DH3": {
+      "file": "chunk-GOMI4DH3.js"
+    }
+  }
+}
