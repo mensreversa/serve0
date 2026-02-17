@@ -1,3 +1,4 @@
+import './chunk-3FIHZZ3U.js';
 import {
   BrowserDomAdapter,
   BrowserGetTestability,
@@ -33,15 +34,12 @@ import {
   withHttpTransferCacheOptions,
   withI18nSupport,
   withIncrementalHydration,
-  withNoHttpTransferCache
-} from "./chunk-3P4OZTQ3.js";
-import "./chunk-3FIHZZ3U.js";
-import "./chunk-QMYHRI2F.js";
-import {
-  getDOM
-} from "./chunk-BDVH55WB.js";
-import "./chunk-VUNTEYGF.js";
-import "./chunk-GOMI4DH3.js";
+  withNoHttpTransferCache,
+} from './chunk-3P4OZTQ3.js';
+import { getDOM } from './chunk-BDVH55WB.js';
+import './chunk-GOMI4DH3.js';
+import './chunk-QMYHRI2F.js';
+import './chunk-VUNTEYGF.js';
 export {
   BrowserModule,
   By,
@@ -78,5 +76,5 @@ export {
   HammerGesturesPlugin as ɵHammerGesturesPlugin,
   KeyEventsPlugin as ɵKeyEventsPlugin,
   SharedStylesHost as ɵSharedStylesHost,
-  getDOM as ɵgetDOM
+  getDOM as ɵgetDOM,
 };
