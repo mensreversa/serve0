@@ -1,63 +1,76 @@
 <!doctype html>
 <html>
-
-<head>
+  <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
 
     <title>Serve0 - Edge Gateway</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reset.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/black.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reset.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/black.min.css"
+    />
 
     <!-- Theme used for syntax highlighted code -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/highlight/monokai.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/highlight/monokai.min.css"
+    />
     <style>
-        .reveal h1,
-        .reveal h2,
-        .reveal h3 {
-            font-family: 'Courier New', Courier, monospace;
-            text-transform: uppercase;
-        }
+      .reveal h1,
+      .reveal h2,
+      .reveal h3 {
+        font-family: 'Courier New', Courier, monospace;
+        text-transform: uppercase;
+      }
 
-        .reveal p {
-            font-family: 'Courier New', Courier, monospace;
-        }
+      .reveal p {
+        font-family: 'Courier New', Courier, monospace;
+      }
     </style>
-</head>
+  </head>
 
-<body>
+  <body>
     <div class="reveal">
-        <div class="slides">
-            <section>
-                <h1>SERVE<span style="color: #666">0</span></h1>
-                <h3>Programmable Edge Gateway</h3>
-                <p>
-                    <small>Logic at the Edge</small>
-                </p>
-            </section>
-            <section>
-                <h2>The Challenge</h2>
-                <p>Static CDNs are dumb.</p>
-                <p class="fragment">Serverless cold starts are slow.</p>
-                <p class="fragment">Managing routing logic is a nightmare.</p>
-            </section>
-            <section>
-                <h2>Enter Serve0</h2>
-                <ul>
-                    <li class="fragment">TypeScript-programmable proxy</li>
-                    <li class="fragment">Zero-latency routing</li>
-                    <li class="fragment">Built-in caching & security</li>
-                    <li class="fragment">Optimized for modern infrastructure</li>
-                </ul>
-            </section>
-            <section>
-                <h1>Start Serving</h1>
-                <p>serve0.com</p>
-            </section>
-        </div>
+      <div class="slides">
+        <section>
+          <h1>SERVE<span style="color: #666">0</span></h1>
+          <h3>Programmable Edge Gateway</h3>
+          <p>
+            <small>Logic at the Edge</small>
+          </p>
+        </section>
+        <section>
+          <h2>The Challenge</h2>
+          <p>Static CDNs are dumb.</p>
+          <p class="fragment">Serverless cold starts are slow.</p>
+          <p class="fragment">Managing routing logic is a nightmare.</p>
+        </section>
+        <section>
+          <h2>Enter Serve0</h2>
+          <ul>
+            <li class="fragment">TypeScript-programmable proxy</li>
+            <li class="fragment">Zero-latency routing</li>
+            <li class="fragment">Built-in caching & security</li>
+            <li class="fragment">Optimized for modern infrastructure</li>
+          </ul>
+        </section>
+        <section>
+          <h1>Start Serving</h1>
+          <p>serve0.com</p>
+        </section>
+      </div>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
@@ -65,17 +78,16 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/markdown/markdown.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/plugin/highlight/highlight.min.js"></script>
     <script>
-        // More info about initialization & config:
-        // - https://revealjs.com/initialization/
-        // - https://revealjs.com/config/
-        Reveal.initialize({
-            hash: true,
-            history: true,
+      // More info about initialization & config:
+      // - https://revealjs.com/initialization/
+      // - https://revealjs.com/config/
+      Reveal.initialize({
+        hash: true,
+        history: true,
 
-            // Learn about plugins: https://revealjs.com/plugins/
-            plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
-        });
+        // Learn about plugins: https://revealjs.com/plugins/
+        plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+      });
     </script>
-</body>
-
+  </body>
 </html>
