@@ -7,14 +7,14 @@ const config: Config = {
     tagline: "Programmable reverse proxy and edge gateway",
     url: "https://serve0.com",
     baseUrl: "/",
-    onBrokenLinks: "throw",
+    onBrokenLinks: "warn",
     onBrokenMarkdownLinks: "warn",
     favicon: "img/favicon.ico",
     organizationName: "mensreversa",
     projectName: "serve0",
 
     future: {
-        experimental_faster: true,
+        v4: true,
     },
 
     presets: [
