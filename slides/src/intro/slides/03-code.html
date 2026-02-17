@@ -1,0 +1,20 @@
+<section class="p-12">
+  <h2 class="text-4xl font-bold mb-12 border-b border-white/10 pb-4 text-white/40 font-mono">
+    [ 03_CODE_EXAMPLE ]
+  </h2>
+  <pre><code class="typescript" data-trim data-noescape>
+import { Serve0 } from '@serve0/core';
+import { Auth } from '@serve0/auth';
+
+const gateway = new Serve0();
+
+// Plug-and-play middleware
+gateway.use(Auth({ secret: 'S3CR3T' }));
+
+gateway.get('/api/users', (ctx) => {
+  return { id: 1, name: 'Edge Node' };
+});
+
+gateway.listen(8080);
+  </code></pre>
+</section>

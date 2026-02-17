@@ -1,21 +1,41 @@
 ---
 sidebar_position: 1
+slug: /
 ---
 
 # Introduction
 
-Welcome to Mount0, the high-performance virtual filesystem for developers.
+**Serve0** is a programmable edge gateway and reverse proxy designed for modern microservices architectures.
 
-## What is Mount0?
+## Why Serve0?
 
-Mount0 allows you to create virtual filesystems that are mounted directly to your OS, enabling you to inspect and modify data structures as if they were files on your disk.
+Standard proxies like Nginx are powerful but hard to extend with custom logic. AWS API Gateway is expensive and vendor-locked.
 
-## Features
+Serve0 offers:
+- **TypeScript First**: Write middleware and plugins in full TypeScript.
+- **Modular**: Pick only the modules you need (Auth, RateLimit, Cache).
+- **Edge Ready**: Designed to run on lightweight edge/serverless runtimes.
 
-- **High Performance**: Optimized for speed and low latency.
-- **Virtual**: Files don't take up disk space until accessed.
-- **Secure**: Built with security in mind.
+## Key Features
 
-## Getting Started
+- **🔐 Authentication**: Built-in JWT and API Key support.
+- **🚦 Rate Limiting**: Redis-backed distributed rate limiting.
+- **⚡ Caching**: Smart caching strategies for high performance.
+- **🔍 Observability**: Integrated logging and metrics.
 
-To get started with Mount0, check out the [Usage Guide](usage).
+## Quick Start
+
+```typescript
+import { Serve0 } from '@serve0/core';
+import { RateLimit } from '@serve0/ratelimit';
+
+const app = new Serve0();
+
+app.use(RateLimit({ window: '1m', limit: 100 }));
+
+app.get('/api', (ctx) => {
+  return { message: 'Hello from Edge' };
+});
+
+app.listen(3000);
+```

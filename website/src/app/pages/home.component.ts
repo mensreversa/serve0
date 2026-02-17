@@ -13,7 +13,10 @@ import { Component } from '@angular/core';
         <p
           class="text-xl md:text-2xl text-white/60 mb-12 max-w-2xl mx-auto font-mono leading-relaxed"
         >
-          Programmable reverse proxy and edge gateway.
+          Programmable edge gateway and reverse proxy.
+          <br /><span class="text-sm mt-4 block text-white/40"
+            >TypeScript • Modular • Serverless-First</span
+          >
         </p>
         <div
           class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-6 font-mono"
@@ -32,6 +35,33 @@ import { Component } from '@angular/core';
           >
             &gt; View_Source
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-zinc-900/50">
+      <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 font-mono">
+        <div class="p-6 border border-white/10 hover:border-white/30 transition">
+          <div class="text-4xl mb-4">🧩</div>
+          <h3 class="text-xl font-bold mb-2">Modular Core</h3>
+          <p class="text-white/60 text-sm">
+            Assemble your gateway with plugins. Auth, RateLimit, and Logging are just imported
+            functions.
+          </p>
+        </div>
+        <div class="p-6 border border-white/10 hover:border-white/30 transition">
+          <div class="text-4xl mb-4">🌍</div>
+          <h3 class="text-xl font-bold mb-2">Edge Native</h3>
+          <p class="text-white/60 text-sm">
+            Lightweight runtime designed for AWS Lambda, Vercel Edge, and Cloudflare Workers.
+          </p>
+        </div>
+        <div class="p-6 border border-white/10 hover:border-white/30 transition">
+          <div class="text-4xl mb-4">🔒</div>
+          <h3 class="text-xl font-bold mb-2">Zero Trust</h3>
+          <p class="text-white/60 text-sm">
+            Built-in security primitives for verifying JWTs and API Keys at the edge.
+          </p>
         </div>
       </div>
     </section>
