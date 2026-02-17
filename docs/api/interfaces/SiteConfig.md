@@ -1,6 +1,6 @@
 # Interface: SiteConfig
 
-Defined in: [packages/core/src/types.ts:43](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L43)
+Defined in: [packages/core/src/types.ts:43](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L43)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:43](https://github.com/mensreversa/serve
 
 > **domain**: `string`
 
-Defined in: [packages/core/src/types.ts:44](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L44)
+Defined in: [packages/core/src/types.ts:44](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L44)
 
 ***
 
@@ -16,7 +16,7 @@ Defined in: [packages/core/src/types.ts:44](https://github.com/mensreversa/serve
 
 > `optional` **middleware**: [`Middleware`](../type-aliases/Middleware.md)[]
 
-Defined in: [packages/core/src/types.ts:47](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L47)
+Defined in: [packages/core/src/types.ts:47](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L47)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [packages/core/src/types.ts:47](https://github.com/mensreversa/serve
 
 > **route**: (`req`) => `string` \| `Promise`\<`string`\>
 
-Defined in: [packages/core/src/types.ts:46](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L46)
+Defined in: [packages/core/src/types.ts:46](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L46)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [packages/core/src/types.ts:46](https://github.com/mensreversa/serve
 
 > `optional` **tls**: [`TlsConfig`](TlsConfig.md)
 
-Defined in: [packages/core/src/types.ts:45](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L45)
+Defined in: [packages/core/src/types.ts:45](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L45)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [packages/core/src/types.ts:45](https://github.com/mensreversa/serve
 
 > `optional` **websocket**: `object`
 
-Defined in: [packages/core/src/types.ts:48](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L48)
+Defined in: [packages/core/src/types.ts:48](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L48)
 
 #### config?
 

@@ -1,6 +1,6 @@
 # Interface: WebSocketConnection
 
-Defined in: [packages/core/src/servers/websocket.ts:15](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L15)
+Defined in: [packages/core/src/servers/websocket.ts:15](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L15)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/servers/websocket.ts:15](https://github.com/mensr
 
 > **readyState**: `number`
 
-Defined in: [packages/core/src/servers/websocket.ts:21](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L21)
+Defined in: [packages/core/src/servers/websocket.ts:21](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L21)
 
 ## Methods
 
@@ -16,7 +16,7 @@ Defined in: [packages/core/src/servers/websocket.ts:21](https://github.com/mensr
 
 > `optional` **\_processFrameData**(`data`): `void`
 
-Defined in: [packages/core/src/servers/websocket.ts:22](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L22)
+Defined in: [packages/core/src/servers/websocket.ts:22](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L22)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [packages/core/src/servers/websocket.ts:22](https://github.com/mensr
 
 > **close**(`code?`, `reason?`): `void`
 
-Defined in: [packages/core/src/servers/websocket.ts:17](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L17)
+Defined in: [packages/core/src/servers/websocket.ts:17](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L17)
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [packages/core/src/servers/websocket.ts:17](https://github.com/mensr
 
 > **on**(`event`, `handler`): `void`
 
-Defined in: [packages/core/src/servers/websocket.ts:18](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L18)
+Defined in: [packages/core/src/servers/websocket.ts:18](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L18)
 
 ##### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [packages/core/src/servers/websocket.ts:18](https://github.com/mensr
 
 > **on**(`event`, `handler`): `void`
 
-Defined in: [packages/core/src/servers/websocket.ts:19](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L19)
+Defined in: [packages/core/src/servers/websocket.ts:19](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L19)
 
 ##### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [packages/core/src/servers/websocket.ts:19](https://github.com/mensr
 
 > **on**(`event`, `handler`): `void`
 
-Defined in: [packages/core/src/servers/websocket.ts:20](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L20)
+Defined in: [packages/core/src/servers/websocket.ts:20](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L20)
 
 ##### Parameters
 
@@ -120,7 +120,7 @@ Defined in: [packages/core/src/servers/websocket.ts:20](https://github.com/mensr
 
 > **send**(`data`): `void`
 
-Defined in: [packages/core/src/servers/websocket.ts:16](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L16)
+Defined in: [packages/core/src/servers/websocket.ts:16](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L16)
 
 #### Parameters
 

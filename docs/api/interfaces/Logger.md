@@ -1,6 +1,6 @@
 # Interface: Logger
 
-Defined in: [packages/core/src/types.ts:15](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L15)
+Defined in: [packages/core/src/types.ts:15](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L15)
 
 ## Methods
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:15](https://github.com/mensreversa/serve
 
 > **debug**(`message`, `meta?`): `void`
 
-Defined in: [packages/core/src/types.ts:19](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L19)
+Defined in: [packages/core/src/types.ts:19](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L19)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [packages/core/src/types.ts:19](https://github.com/mensreversa/serve
 
 > **error**(`message`, `meta?`): `void`
 
-Defined in: [packages/core/src/types.ts:18](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L18)
+Defined in: [packages/core/src/types.ts:18](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L18)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [packages/core/src/types.ts:18](https://github.com/mensreversa/serve
 
 > **info**(`message`, `meta?`): `void`
 
-Defined in: [packages/core/src/types.ts:16](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L16)
+Defined in: [packages/core/src/types.ts:16](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L16)
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [packages/core/src/types.ts:16](https://github.com/mensreversa/serve
 
 > **warn**(`message`, `meta?`): `void`
 
-Defined in: [packages/core/src/types.ts:17](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/types.ts#L17)
+Defined in: [packages/core/src/types.ts:17](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/types.ts#L17)
 
 #### Parameters
 

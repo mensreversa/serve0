@@ -2,7 +2,7 @@
 
 > **proxyWebSocket**(`req`, `socket`, `head`, `target`, `config?`): `Promise`\<`void`\>
 
-Defined in: [packages/core/src/servers/websocket.ts:33](https://github.com/mensreversa/serve0/blob/dbfd693dc3a8cb4b21643c710e6a8448ab5dd757/packages/core/src/servers/websocket.ts#L33)
+Defined in: [packages/core/src/servers/websocket.ts:33](https://github.com/mensreversa/serve0/blob/1867820dd280eda070155bcde3722971451de7e8/packages/core/src/servers/websocket.ts#L33)
 
 Proxy WebSocket connection to upstream server
 
