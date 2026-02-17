@@ -14,7 +14,6 @@
   ],
   "scripts": {
     "prepare": "husky install",
-    "install:all": "npm install && npm install --prefix examples/simple && npm install --prefix examples/embed && npm install --prefix benchmark",
     "install:examples": "npm install --prefix examples/simple && npm install --prefix examples/embed",
     "install:benchmark": "npm install --prefix benchmark",
     "build:core": "cd packages/core && npm run build",
@@ -30,7 +29,6 @@
     "test:watch": "npm run test:watch --workspaces --if-present",
     "test:coverage": "npm run test:coverage --workspaces --if-present",
     "docs": "typedoc",
-    "docs:build": "typedoc",
     "docs:api": "typedoc",
     "slides:dev": "npm run dev --workspace=slides",
     "video:dev": "npm run start --workspace=video",
@@ -44,7 +42,7 @@
     "update": "ncu -u",
     "update:workspaces": "ncu -u --workspaces",
     "update:all": "npm run update && npm run update:workspaces",
-    "install:all": "npm install -f && npm install -f --workspaces"
+    "install:all": "npm install -f && npm install -f --workspaces && npm run install:examples && npm run install:benchmark"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
