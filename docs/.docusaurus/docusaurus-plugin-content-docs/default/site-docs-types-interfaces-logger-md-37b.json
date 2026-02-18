@@ -1,0 +1,24 @@
+{
+  "id": "types/interfaces/Logger",
+  "title": "Interface: Logger",
+  "description": "Defined in15",
+  "source": "@site/docs/types/interfaces/Logger.md",
+  "sourceDirName": "types/interfaces",
+  "slug": "/types/interfaces/Logger",
+  "permalink": "/types/interfaces/Logger",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/interfaces/Logger.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Interface: DNSProvider",
+    "permalink": "/types/interfaces/DNSProvider"
+  },
+  "next": {
+    "title": "Interface: Metrics",
+    "permalink": "/types/interfaces/Metrics"
+  }
+}

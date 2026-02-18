@@ -1,0 +1,24 @@
+{
+  "id": "reference/classes/FileCertificateManager",
+  "title": "Class: FileCertificateManager",
+  "description": "Defined in20",
+  "source": "@site/docs/reference/classes/FileCertificateManager.md",
+  "sourceDirName": "reference/classes",
+  "slug": "/reference/classes/FileCertificateManager",
+  "permalink": "/reference/classes/FileCertificateManager",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/classes/FileCertificateManager.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "@serve0/core",
+    "permalink": "/reference/"
+  },
+  "next": {
+    "title": "Class: HttpChallengeHandler",
+    "permalink": "/reference/classes/HttpChallengeHandler"
+  }
+}

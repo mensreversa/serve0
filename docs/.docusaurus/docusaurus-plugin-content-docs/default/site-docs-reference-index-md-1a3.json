@@ -1,0 +1,24 @@
+{
+  "id": "reference/index",
+  "title": "@serve0/core",
+  "description": "High-performance, programmable reverse proxy and edge gateway core for serve0.",
+  "source": "@site/docs/reference/index.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/",
+  "permalink": "/reference/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Architecture",
+    "permalink": "/architecture"
+  },
+  "next": {
+    "title": "Class: FileCertificateManager",
+    "permalink": "/reference/classes/FileCertificateManager"
+  }
+}

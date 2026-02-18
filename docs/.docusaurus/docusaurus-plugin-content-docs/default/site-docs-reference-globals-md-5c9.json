@@ -1,0 +1,24 @@
+{
+  "id": "reference/globals",
+  "title": "@serve0/core",
+  "description": "Classes",
+  "source": "@site/docs/reference/globals.md",
+  "sourceDirName": "reference",
+  "slug": "/reference/globals",
+  "permalink": "/reference/globals",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/globals.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Function: serve0()",
+    "permalink": "/reference/functions/serve0"
+  },
+  "next": {
+    "title": "Interface: CertificateManager",
+    "permalink": "/reference/interfaces/CertificateManager"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "types/index",
+  "title": "@serve0/core",
+  "description": "Classes",
+  "source": "@site/docs/types/index.md",
+  "sourceDirName": "types",
+  "slug": "/types/",
+  "permalink": "/types/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Function: serve0()",
+    "permalink": "/types/functions/serve0"
+  },
+  "next": {
+    "title": "Interface: CertificateManager",
+    "permalink": "/types/interfaces/CertificateManager"
+  }
+}

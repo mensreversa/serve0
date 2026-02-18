@@ -1,0 +1,24 @@
+{
+  "id": "types/functions/proxyWebSocket",
+  "title": "Function: proxyWebSocket()",
+  "description": "proxyWebSocket(req, socket, head, target, config?): Promise\\",
+  "source": "@site/docs/types/functions/proxyWebSocket.md",
+  "sourceDirName": "types/functions",
+  "slug": "/types/functions/proxyWebSocket",
+  "permalink": "/types/functions/proxyWebSocket",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/functions/proxyWebSocket.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Function: createWebSocketHandler()",
+    "permalink": "/types/functions/createWebSocketHandler"
+  },
+  "next": {
+    "title": "Function: serve0()",
+    "permalink": "/types/functions/serve0"
+  }
+}

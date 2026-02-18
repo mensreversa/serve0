@@ -1,0 +1,50 @@
+{
+  "permalink": "/blog/serverless-inference",
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/blog/2026-02-18-ai-inference.md",
+  "source": "@site/blog/2026-02-18-ai-inference.md",
+  "title": "Rethinking AI Serving with Serve0",
+  "description": "Serving large language models (LLMs) is expensive. GPU utilization is often low, and cold starts kill user experience. Serve0 is our answer to the inference efficiency problem.",
+  "date": "2026-02-18T00:00:00.000Z",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/blog/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "inference",
+      "permalink": "/blog/tags/inference"
+    },
+    {
+      "inline": true,
+      "label": "serverless",
+      "permalink": "/blog/tags/serverless"
+    }
+  ],
+  "readingTime": 0.68,
+  "hasTruncateMarker": true,
+  "authors": [
+    {
+      "name": "Mens Reversa Team",
+      "title": "Maintainers",
+      "url": "https://github.com/mensreversa",
+      "imageURL": "https://github.com/mensreversa.png",
+      "key": "mensreversa",
+      "page": null
+    }
+  ],
+  "frontMatter": {
+    "slug": "serverless-inference",
+    "title": "Rethinking AI Serving with Serve0",
+    "authors": [
+      "mensreversa"
+    ],
+    "tags": [
+      "ai",
+      "inference",
+      "serverless"
+    ]
+  },
+  "unlisted": false
+}

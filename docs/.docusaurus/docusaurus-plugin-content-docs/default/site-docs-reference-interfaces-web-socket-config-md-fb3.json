@@ -1,0 +1,24 @@
+{
+  "id": "reference/interfaces/WebSocketConfig",
+  "title": "Interface: WebSocketConfig",
+  "description": "Defined in6",
+  "source": "@site/docs/reference/interfaces/WebSocketConfig.md",
+  "sourceDirName": "reference/interfaces",
+  "slug": "/reference/interfaces/WebSocketConfig",
+  "permalink": "/reference/interfaces/WebSocketConfig",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/interfaces/WebSocketConfig.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Interface: TlsConfig",
+    "permalink": "/reference/interfaces/TlsConfig"
+  },
+  "next": {
+    "title": "Interface: WebSocketConnection",
+    "permalink": "/reference/interfaces/WebSocketConnection"
+  }
+}

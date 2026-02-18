@@ -1,0 +1,24 @@
+{
+  "id": "reference/functions/createWebSocketHandler",
+  "title": "Function: createWebSocketHandler()",
+  "description": "createWebSocketHandler(handler): (req, socket, head) => Promise\\",
+  "source": "@site/docs/reference/functions/createWebSocketHandler.md",
+  "sourceDirName": "reference/functions",
+  "slug": "/reference/functions/createWebSocketHandler",
+  "permalink": "/reference/functions/createWebSocketHandler",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/functions/createWebSocketHandler.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Class: Serve0",
+    "permalink": "/reference/classes/Serve0"
+  },
+  "next": {
+    "title": "Function: proxyWebSocket()",
+    "permalink": "/reference/functions/proxyWebSocket"
+  }
+}

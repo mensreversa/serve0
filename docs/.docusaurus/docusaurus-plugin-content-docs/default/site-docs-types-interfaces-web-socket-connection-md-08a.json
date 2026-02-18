@@ -1,0 +1,24 @@
+{
+  "id": "types/interfaces/WebSocketConnection",
+  "title": "Interface: WebSocketConnection",
+  "description": "Defined in15",
+  "source": "@site/docs/types/interfaces/WebSocketConnection.md",
+  "sourceDirName": "types/interfaces",
+  "slug": "/types/interfaces/WebSocketConnection",
+  "permalink": "/types/interfaces/WebSocketConnection",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/interfaces/WebSocketConnection.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Interface: WebSocketConfig",
+    "permalink": "/types/interfaces/WebSocketConfig"
+  },
+  "next": {
+    "title": "Interface: WebSocketHandler()",
+    "permalink": "/types/interfaces/WebSocketHandler"
+  }
+}

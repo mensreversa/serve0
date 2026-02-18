@@ -1,0 +1,24 @@
+{
+  "id": "types/interfaces/Metrics",
+  "title": "Interface: Metrics",
+  "description": "Defined in22",
+  "source": "@site/docs/types/interfaces/Metrics.md",
+  "sourceDirName": "types/interfaces",
+  "slug": "/types/interfaces/Metrics",
+  "permalink": "/types/interfaces/Metrics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/interfaces/Metrics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Interface: Logger",
+    "permalink": "/types/interfaces/Logger"
+  },
+  "next": {
+    "title": "Interface: ProxyContext",
+    "permalink": "/types/interfaces/ProxyContext"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "types/interfaces/ProxyRouter",
+  "title": "Interface: ProxyRouter",
+  "description": "Defined in39",
+  "source": "@site/docs/types/interfaces/ProxyRouter.md",
+  "sourceDirName": "types/interfaces",
+  "slug": "/types/interfaces/ProxyRouter",
+  "permalink": "/types/interfaces/ProxyRouter",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/interfaces/ProxyRouter.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Interface: ProxyPlugin",
+    "permalink": "/types/interfaces/ProxyPlugin"
+  },
+  "next": {
+    "title": "Interface: RequestContext",
+    "permalink": "/types/interfaces/RequestContext"
+  }
+}

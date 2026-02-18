@@ -1,0 +1,24 @@
+{
+  "id": "types/variables/WS_CLOSED",
+  "title": "Variable: WS\\_CLOSED",
+  "description": "const WS\\_CLOSED: 3 = 3",
+  "source": "@site/docs/types/variables/WS_CLOSED.md",
+  "sourceDirName": "types/variables",
+  "slug": "/types/variables/WS_CLOSED",
+  "permalink": "/types/variables/WS_CLOSED",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/variables/WS_CLOSED.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Type Alias: Middleware()",
+    "permalink": "/types/type-aliases/Middleware"
+  },
+  "next": {
+    "title": "Variable: WS\\_CLOSING",
+    "permalink": "/types/variables/WS_CLOSING"
+  }
+}

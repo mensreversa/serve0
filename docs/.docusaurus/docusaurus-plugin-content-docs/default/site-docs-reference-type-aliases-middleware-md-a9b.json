@@ -1,0 +1,24 @@
+{
+  "id": "reference/type-aliases/Middleware",
+  "title": "Type Alias: Middleware()",
+  "description": "Middleware = (ctx, next) => Promise\\",
+  "source": "@site/docs/reference/type-aliases/Middleware.md",
+  "sourceDirName": "reference/type-aliases",
+  "slug": "/reference/type-aliases/Middleware",
+  "permalink": "/reference/type-aliases/Middleware",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/type-aliases/Middleware.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Interface: WebSocketHandler()",
+    "permalink": "/reference/interfaces/WebSocketHandler"
+  },
+  "next": {
+    "title": "Variable: WS\\_CLOSED",
+    "permalink": "/reference/variables/WS_CLOSED"
+  }
+}

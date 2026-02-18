@@ -1,0 +1,24 @@
+{
+  "id": "types/classes/Serve0",
+  "title": "Class: Serve0",
+  "description": "Defined in18",
+  "source": "@site/docs/types/classes/Serve0.md",
+  "sourceDirName": "types/classes",
+  "slug": "/types/classes/Serve0",
+  "permalink": "/types/classes/Serve0",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/classes/Serve0.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Class: HttpChallengeHandler",
+    "permalink": "/types/classes/HttpChallengeHandler"
+  },
+  "next": {
+    "title": "Function: createWebSocketHandler()",
+    "permalink": "/types/functions/createWebSocketHandler"
+  }
+}

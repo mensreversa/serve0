@@ -1,0 +1,24 @@
+{
+  "id": "types/interfaces/ServeOptions",
+  "title": "Interface: ServeOptions",
+  "description": "Defined in9",
+  "source": "@site/docs/types/interfaces/ServeOptions.md",
+  "sourceDirName": "types/interfaces",
+  "slug": "/types/interfaces/ServeOptions",
+  "permalink": "/types/interfaces/ServeOptions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/interfaces/ServeOptions.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Interface: RequestContext",
+    "permalink": "/types/interfaces/RequestContext"
+  },
+  "next": {
+    "title": "Interface: SiteConfig",
+    "permalink": "/types/interfaces/SiteConfig"
+  }
+}

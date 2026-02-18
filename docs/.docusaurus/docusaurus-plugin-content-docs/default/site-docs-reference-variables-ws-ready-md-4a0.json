@@ -1,0 +1,20 @@
+{
+  "id": "reference/variables/WS_READY",
+  "title": "Variable: WS\\_READY",
+  "description": "const WS\\_READY: 1 = 1",
+  "source": "@site/docs/reference/variables/WS_READY.md",
+  "sourceDirName": "reference/variables",
+  "slug": "/reference/variables/WS_READY",
+  "permalink": "/reference/variables/WS_READY",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/variables/WS_READY.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Variable: WS\\_CLOSING",
+    "permalink": "/reference/variables/WS_CLOSING"
+  }
+}

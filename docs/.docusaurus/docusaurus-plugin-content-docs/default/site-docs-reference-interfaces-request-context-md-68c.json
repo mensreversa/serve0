@@ -1,0 +1,24 @@
+{
+  "id": "reference/interfaces/RequestContext",
+  "title": "Interface: RequestContext",
+  "description": "Defined in4",
+  "source": "@site/docs/reference/interfaces/RequestContext.md",
+  "sourceDirName": "reference/interfaces",
+  "slug": "/reference/interfaces/RequestContext",
+  "permalink": "/reference/interfaces/RequestContext",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/interfaces/RequestContext.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Interface: ProxyRouter",
+    "permalink": "/reference/interfaces/ProxyRouter"
+  },
+  "next": {
+    "title": "Interface: ServeOptions",
+    "permalink": "/reference/interfaces/ServeOptions"
+  }
+}

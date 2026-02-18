@@ -1,0 +1,24 @@
+{
+  "id": "types/classes/HttpChallengeHandler",
+  "title": "Class: HttpChallengeHandler",
+  "description": "Defined in15",
+  "source": "@site/docs/types/classes/HttpChallengeHandler.md",
+  "sourceDirName": "types/classes",
+  "slug": "/types/classes/HttpChallengeHandler",
+  "permalink": "/types/classes/HttpChallengeHandler",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/types/classes/HttpChallengeHandler.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "apiSidebar",
+  "previous": {
+    "title": "Class: FileCertificateManager",
+    "permalink": "/types/classes/FileCertificateManager"
+  },
+  "next": {
+    "title": "Class: Serve0",
+    "permalink": "/types/classes/Serve0"
+  }
+}

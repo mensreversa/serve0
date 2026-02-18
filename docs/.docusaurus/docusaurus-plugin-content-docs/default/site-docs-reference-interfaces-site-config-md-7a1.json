@@ -1,0 +1,24 @@
+{
+  "id": "reference/interfaces/SiteConfig",
+  "title": "Interface: SiteConfig",
+  "description": "Defined in43",
+  "source": "@site/docs/reference/interfaces/SiteConfig.md",
+  "sourceDirName": "reference/interfaces",
+  "slug": "/reference/interfaces/SiteConfig",
+  "permalink": "/reference/interfaces/SiteConfig",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/interfaces/SiteConfig.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Interface: ServeOptions",
+    "permalink": "/reference/interfaces/ServeOptions"
+  },
+  "next": {
+    "title": "Interface: TlsConfig",
+    "permalink": "/reference/interfaces/TlsConfig"
+  }
+}

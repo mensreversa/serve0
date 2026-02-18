@@ -1,0 +1,24 @@
+{
+  "id": "reference/functions/serve0",
+  "title": "Function: serve0()",
+  "description": "serve0(): Serve0",
+  "source": "@site/docs/reference/functions/serve0.md",
+  "sourceDirName": "reference/functions",
+  "slug": "/reference/functions/serve0",
+  "permalink": "/reference/functions/serve0",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/functions/serve0.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Function: proxyWebSocket()",
+    "permalink": "/reference/functions/proxyWebSocket"
+  },
+  "next": {
+    "title": "@serve0/core",
+    "permalink": "/reference/globals"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "reference/interfaces/DNSProvider",
+  "title": "Interface: DNSProvider",
+  "description": "Defined in5",
+  "source": "@site/docs/reference/interfaces/DNSProvider.md",
+  "sourceDirName": "reference/interfaces",
+  "slug": "/reference/interfaces/DNSProvider",
+  "permalink": "/reference/interfaces/DNSProvider",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/interfaces/DNSProvider.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Interface: CertificateManager",
+    "permalink": "/reference/interfaces/CertificateManager"
+  },
+  "next": {
+    "title": "Interface: Logger",
+    "permalink": "/reference/interfaces/Logger"
+  }
+}

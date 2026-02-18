@@ -1,0 +1,24 @@
+{
+  "id": "reference/interfaces/CertificateManager",
+  "title": "Interface: CertificateManager",
+  "description": "Defined in14",
+  "source": "@site/docs/reference/interfaces/CertificateManager.md",
+  "sourceDirName": "reference/interfaces",
+  "slug": "/reference/interfaces/CertificateManager",
+  "permalink": "/reference/interfaces/CertificateManager",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mensreversa/serve0/tree/main/docs/docs/reference/interfaces/CertificateManager.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "@serve0/core",
+    "permalink": "/reference/globals"
+  },
+  "next": {
+    "title": "Interface: DNSProvider",
+    "permalink": "/reference/interfaces/DNSProvider"
+  }
+}
