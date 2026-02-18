@@ -1,19 +1,7 @@
 {
   "$schema": "https://typedoc.org/schema.json",
   "entryPointStrategy": "packages",
-  "entryPoints": [
-    "packages/auth",
-    "packages/balancer",
-    "packages/cloudflare",
-    "packages/core",
-    "packages/cors",
-    "packages/health",
-    "packages/logger",
-    "packages/metrics",
-    "packages/ratelimit",
-    "packages/route53",
-    "packages/security"
-  ],
+  "entryPoints": ["packages/auth", "packages/balancer", "packages/cloudflare", "packages/core", "packages/cors", "packages/health", "packages/logger", "packages/metrics", "packages/ratelimit", "packages/route53", "packages/security"],
   "out": "docs/docs/types",
   "name": "Serve0 API Documentation",
   "readme": "README.md",
