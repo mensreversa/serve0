@@ -3,8 +3,47 @@
  */
 
 import { IncomingMessage, ServerResponse } from "http";
+import { PassThrough } from "stream";
 import { serve0 } from "../src/serve0";
 import { ProxyPlugin } from "../src/types";
+
+jest.mock("http", () => {
+  const { PassThrough } = require("stream");
+  return {
+    ...jest.requireActual("http"),
+    request: jest.fn((options, cb) => {
+      const mockReq = new PassThrough();
+      const mockRes = new PassThrough();
+      // @ts-ignore
+      mockRes.statusCode = 200;
+      // @ts-ignore
+      mockRes.headers = {};
+      if (cb) {
+        process.nextTick(() => cb(mockRes));
+      }
+      return mockReq;
+    }),
+  };
+});
+
+jest.mock("https", () => {
+  const { PassThrough } = require("stream");
+  return {
+    ...jest.requireActual("https"),
+    request: jest.fn((options, cb) => {
+      const mockReq = new PassThrough();
+      const mockRes = new PassThrough();
+      // @ts-ignore
+      mockRes.statusCode = 200;
+      // @ts-ignore
+      mockRes.headers = {};
+      if (cb) {
+        process.nextTick(() => cb(mockRes));
+      }
+      return mockReq;
+    }),
+  };
+});
 
 describe("Serve0", () => {
   describe("handle", () => {
@@ -117,18 +156,16 @@ describe("Serve0", () => {
         route: route2,
       });
 
-      const req = {
-        headers: { host: "example.com" },
-        url: "/test",
-        method: "GET",
-      } as unknown as IncomingMessage;
+      const req = new PassThrough() as unknown as IncomingMessage;
+      req.headers = { host: "example.com" };
+      req.url = "/test";
+      req.method = "GET";
 
-      const res = {
-        statusCode: 200,
-        setHeader: jest.fn(),
-        end: jest.fn(),
-        destroy: jest.fn(),
-      } as unknown as ServerResponse;
+      const res = new PassThrough() as unknown as ServerResponse;
+      res.statusCode = 200;
+      res.setHeader = jest.fn();
+      jest.spyOn(res, "end");
+      jest.spyOn(res, "destroy");
 
       await handleRequest(req, res);
 
@@ -137,18 +174,16 @@ describe("Serve0", () => {
     });
 
     test("should return 404 for non-matching domain", async () => {
-      const req = {
-        headers: { host: "unknown.com" },
-        url: "/test",
-        method: "GET",
-      } as unknown as IncomingMessage;
+      const req = new PassThrough() as unknown as IncomingMessage;
+      req.headers = { host: "unknown.com" };
+      req.url = "/test";
+      req.method = "GET";
 
-      const res = {
-        statusCode: 200,
-        setHeader: jest.fn(),
-        end: jest.fn(),
-        destroy: jest.fn(),
-      } as unknown as ServerResponse;
+      const res = new PassThrough() as unknown as ServerResponse;
+      res.statusCode = 200;
+      res.setHeader = jest.fn();
+      jest.spyOn(res, "end");
+      jest.spyOn(res, "destroy");
 
       await handleRequest(req, res);
 
@@ -163,18 +198,16 @@ describe("Serve0", () => {
         route,
       });
 
-      const req = {
-        headers: { host: "api.example.com" },
-        url: "/test",
-        method: "GET",
-      } as unknown as IncomingMessage;
+      const req = new PassThrough() as unknown as IncomingMessage;
+      req.headers = { host: "api.example.com" };
+      req.url = "/test";
+      req.method = "GET";
 
-      const res = {
-        statusCode: 200,
-        setHeader: jest.fn(),
-        end: jest.fn(),
-        destroy: jest.fn(),
-      } as unknown as ServerResponse;
+      const res = new PassThrough() as unknown as ServerResponse;
+      res.statusCode = 200;
+      res.setHeader = jest.fn();
+      jest.spyOn(res, "end");
+      jest.spyOn(res, "destroy");
 
       await handleRequest(req, res);
 
@@ -218,18 +251,16 @@ describe("Serve0", () => {
 
       const { stop, handleRequest } = await app.serve(0);
 
-      const req = {
-        headers: { host: "localhost" },
-        url: "/test",
-        method: "GET",
-      } as unknown as IncomingMessage;
+      const req = new PassThrough() as unknown as IncomingMessage;
+      req.headers = { host: "localhost" };
+      req.url = "/test";
+      req.method = "GET";
 
-      const res = {
-        statusCode: 200,
-        setHeader: jest.fn(),
-        end: jest.fn(),
-        destroy: jest.fn(),
-      } as unknown as ServerResponse;
+      const res = new PassThrough() as unknown as ServerResponse;
+      res.statusCode = 200;
+      res.setHeader = jest.fn();
+      jest.spyOn(res, "end");
+      jest.spyOn(res, "destroy");
 
       await handleRequest(req, res);
 
@@ -249,18 +280,16 @@ describe("Serve0", () => {
 
       const { stop, handleRequest } = await app.serve(0);
 
-      const req = {
-        headers: { host: "localhost" },
-        url: "/test",
-        method: "GET",
-      } as unknown as IncomingMessage;
+      const req = new PassThrough() as unknown as IncomingMessage;
+      req.headers = { host: "localhost" };
+      req.url = "/test";
+      req.method = "GET";
 
-      const res = {
-        statusCode: 200,
-        setHeader: jest.fn(),
-        end: jest.fn(),
-        destroy: jest.fn(),
-      } as unknown as ServerResponse;
+      const res = new PassThrough() as unknown as ServerResponse;
+      res.statusCode = 200;
+      res.setHeader = jest.fn();
+      jest.spyOn(res, "end");
+      jest.spyOn(res, "destroy");
 
       await handleRequest(req, res);
 
