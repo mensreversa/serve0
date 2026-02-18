@@ -1,1 +1,1 @@
-export { InMemoryMetricsPlugin } from './inmemory.js';
+export { InMemoryMetricsPlugin } from "./inmemory.js";

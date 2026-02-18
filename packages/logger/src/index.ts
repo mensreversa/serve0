@@ -1,1 +1,1 @@
-export { ConsoleLoggerPlugin } from './console.js';
+export { ConsoleLoggerPlugin } from "./console.js";

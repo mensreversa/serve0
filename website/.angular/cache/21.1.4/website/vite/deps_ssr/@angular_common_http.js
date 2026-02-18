@@ -1,7 +1,7 @@
-import { createRequire } from 'module';
-import './chunk-6DU2HRTW.js';
-import './chunk-DLRFSN7B.js';
-import './chunk-EV7XQRJH.js';
+import { createRequire } from "module";
+import "./chunk-6DU2HRTW.js";
+import "./chunk-DLRFSN7B.js";
+import "./chunk-EV7XQRJH.js";
 import {
   FetchBackend,
   HTTP_INTERCEPTORS,
@@ -42,7 +42,7 @@ import {
   withNoXsrfProtection,
   withRequestsMadeViaParent,
   withXsrfConfiguration,
-} from './chunk-W6MOMGDK.js';
+} from "./chunk-W6MOMGDK.js";
 const require = createRequire(import.meta.url);
 export {
   FetchBackend,

@@ -2,56 +2,56 @@
  * Serve0 Proxy Tests
  */
 
-import { IncomingMessage, ServerResponse } from 'http';
-import { serve0 } from '../src/serve0';
-import { ProxyPlugin } from '../src/types';
+import { IncomingMessage, ServerResponse } from "http";
+import { serve0 } from "../src/serve0";
+import { ProxyPlugin } from "../src/types";
 
-describe('Serve0', () => {
-  describe('handle', () => {
-    test('should add route handlers', () => {
+describe("Serve0", () => {
+  describe("handle", () => {
+    test("should add route handlers", () => {
       const app = serve0();
 
-      app.handle('localhost', {
-        route: jest.fn().mockResolvedValue('http://localhost:3000'),
+      app.handle("localhost", {
+        route: jest.fn().mockResolvedValue("http://localhost:3000"),
       });
 
-      app.handle('api.example.com', {
-        route: jest.fn().mockResolvedValue('http://localhost:3001'),
+      app.handle("api.example.com", {
+        route: jest.fn().mockResolvedValue("http://localhost:3001"),
       });
 
       expect(app).toBeDefined();
     });
 
-    test('should support wildcard domains', () => {
+    test("should support wildcard domains", () => {
       const app = serve0();
 
-      app.handle('*.example.com', {
-        route: jest.fn().mockResolvedValue('http://localhost:3000'),
+      app.handle("*.example.com", {
+        route: jest.fn().mockResolvedValue("http://localhost:3000"),
       });
 
       expect(app).toBeDefined();
     });
 
-    test('should chain handle calls', () => {
+    test("should chain handle calls", () => {
       const app = serve0();
 
       const result = app
-        .handle('localhost', {
-          route: jest.fn().mockResolvedValue('http://localhost:3000'),
+        .handle("localhost", {
+          route: jest.fn().mockResolvedValue("http://localhost:3000"),
         })
-        .handle('api.example.com', {
-          route: jest.fn().mockResolvedValue('http://localhost:3001'),
+        .handle("api.example.com", {
+          route: jest.fn().mockResolvedValue("http://localhost:3001"),
         });
 
       expect(result).toBe(app);
     });
   });
 
-  describe('plugin', () => {
-    test('should add plugins', () => {
+  describe("plugin", () => {
+    test("should add plugins", () => {
       const app = serve0();
       const mockPlugin: ProxyPlugin = {
-        name: 'test-plugin',
+        name: "test-plugin",
         setup: jest.fn(),
       };
 
@@ -60,10 +60,10 @@ describe('Serve0', () => {
       expect(app).toBeDefined();
     });
 
-    test('should chain plugin calls', () => {
+    test("should chain plugin calls", () => {
       const app = serve0();
-      const plugin1: ProxyPlugin = { name: 'plugin1' };
-      const plugin2: ProxyPlugin = { name: 'plugin2' };
+      const plugin1: ProxyPlugin = { name: "plugin1" };
+      const plugin2: ProxyPlugin = { name: "plugin2" };
 
       const result = app.plugin(plugin1).plugin(plugin2);
 
@@ -71,12 +71,12 @@ describe('Serve0', () => {
     });
   });
 
-  describe('serve', () => {
-    test('should start and stop server', async () => {
+  describe("serve", () => {
+    test("should start and stop server", async () => {
       const app = serve0();
 
-      app.handle('localhost', {
-        route: jest.fn().mockResolvedValue('http://localhost:3000'),
+      app.handle("localhost", {
+        route: jest.fn().mockResolvedValue("http://localhost:3000"),
       });
 
       const { stop } = await app.serve(0);
@@ -86,15 +86,15 @@ describe('Serve0', () => {
     });
   });
 
-  describe('Request Routing', () => {
+  describe("Request Routing", () => {
     let app: ReturnType<typeof serve0>;
     let stop: () => Promise<void>;
     let handleRequest: (req: IncomingMessage, res: ServerResponse) => Promise<void>;
 
     beforeEach(async () => {
       app = serve0();
-      app.handle('localhost', {
-        route: jest.fn().mockResolvedValue('http://localhost:3000'),
+      app.handle("localhost", {
+        route: jest.fn().mockResolvedValue("http://localhost:3000"),
       });
       const result = await app.serve(0);
       stop = result.stop;
@@ -105,22 +105,22 @@ describe('Serve0', () => {
       await stop();
     });
 
-    test('should route to correct site by domain', async () => {
-      const route1 = jest.fn().mockResolvedValue('http://localhost:3000');
-      const route2 = jest.fn().mockResolvedValue('http://localhost:3001');
+    test("should route to correct site by domain", async () => {
+      const route1 = jest.fn().mockResolvedValue("http://localhost:3000");
+      const route2 = jest.fn().mockResolvedValue("http://localhost:3001");
 
-      app.handle('example.com', {
+      app.handle("example.com", {
         route: route1,
       });
 
-      app.handle('api.example.com', {
+      app.handle("api.example.com", {
         route: route2,
       });
 
       const req = {
-        headers: { host: 'example.com' },
-        url: '/test',
-        method: 'GET',
+        headers: { host: "example.com" },
+        url: "/test",
+        method: "GET",
       } as unknown as IncomingMessage;
 
       const res = {
@@ -136,11 +136,11 @@ describe('Serve0', () => {
       expect(route2).not.toHaveBeenCalled();
     });
 
-    test('should return 404 for non-matching domain', async () => {
+    test("should return 404 for non-matching domain", async () => {
       const req = {
-        headers: { host: 'unknown.com' },
-        url: '/test',
-        method: 'GET',
+        headers: { host: "unknown.com" },
+        url: "/test",
+        method: "GET",
       } as unknown as IncomingMessage;
 
       const res = {
@@ -153,20 +153,20 @@ describe('Serve0', () => {
       await handleRequest(req, res);
 
       expect(res.statusCode).toBe(404);
-      expect(res.end).toHaveBeenCalledWith('Site not found');
+      expect(res.end).toHaveBeenCalledWith("Site not found");
     });
 
-    test('should support wildcard domain matching', async () => {
-      const route = jest.fn().mockResolvedValue('http://localhost:3000');
+    test("should support wildcard domain matching", async () => {
+      const route = jest.fn().mockResolvedValue("http://localhost:3000");
 
-      app.handle('*.example.com', {
+      app.handle("*.example.com", {
         route,
       });
 
       const req = {
-        headers: { host: 'api.example.com' },
-        url: '/test',
-        method: 'GET',
+        headers: { host: "api.example.com" },
+        url: "/test",
+        method: "GET",
       } as unknown as IncomingMessage;
 
       const res = {
@@ -182,18 +182,18 @@ describe('Serve0', () => {
     });
   });
 
-  describe('Plugin Integration', () => {
-    test('should call plugin setup on serve', async () => {
+  describe("Plugin Integration", () => {
+    test("should call plugin setup on serve", async () => {
       const app = serve0();
       const setupFn = jest.fn();
       const plugin: ProxyPlugin = {
-        name: 'test-plugin',
+        name: "test-plugin",
         setup: setupFn,
       };
 
       app.plugin(plugin);
-      app.handle('localhost', {
-        route: jest.fn().mockResolvedValue('http://localhost:3000'),
+      app.handle("localhost", {
+        route: jest.fn().mockResolvedValue("http://localhost:3000"),
       });
 
       const { stop } = await app.serve(0);
@@ -203,25 +203,25 @@ describe('Serve0', () => {
       await stop();
     });
 
-    test('should call plugin onRequest', async () => {
+    test("should call plugin onRequest", async () => {
       const app = serve0();
       const onRequestFn = jest.fn().mockResolvedValue(undefined);
       const plugin: ProxyPlugin = {
-        name: 'test-plugin',
+        name: "test-plugin",
         onRequest: onRequestFn,
       };
 
       app.plugin(plugin);
-      app.handle('localhost', {
-        route: jest.fn().mockResolvedValue('http://localhost:3000'),
+      app.handle("localhost", {
+        route: jest.fn().mockResolvedValue("http://localhost:3000"),
       });
 
       const { stop, handleRequest } = await app.serve(0);
 
       const req = {
-        headers: { host: 'localhost' },
-        url: '/test',
-        method: 'GET',
+        headers: { host: "localhost" },
+        url: "/test",
+        method: "GET",
       } as unknown as IncomingMessage;
 
       const res = {
@@ -239,20 +239,20 @@ describe('Serve0', () => {
     });
   });
 
-  describe('Error Handling', () => {
-    test('should handle route returning null', async () => {
+  describe("Error Handling", () => {
+    test("should handle route returning null", async () => {
       const app = serve0();
 
-      app.handle('localhost', {
+      app.handle("localhost", {
         route: jest.fn().mockResolvedValue(null),
       });
 
       const { stop, handleRequest } = await app.serve(0);
 
       const req = {
-        headers: { host: 'localhost' },
-        url: '/test',
-        method: 'GET',
+        headers: { host: "localhost" },
+        url: "/test",
+        method: "GET",
       } as unknown as IncomingMessage;
 
       const res = {
@@ -265,7 +265,7 @@ describe('Serve0', () => {
       await handleRequest(req, res);
 
       expect(res.statusCode).toBe(404);
-      expect(res.end).toHaveBeenCalledWith('No route found');
+      expect(res.end).toHaveBeenCalledWith("No route found");
 
       await stop();
     });

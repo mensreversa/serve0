@@ -25,17 +25,17 @@ npm install @serve0/core @serve0/logger
 ### Basic Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { ConsoleLoggerPlugin } from '@serve0/logger';
+import { serve0 } from "@serve0/core";
+import { ConsoleLoggerPlugin } from "@serve0/logger";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    if (req.url?.startsWith('/api')) {
-      return 'http://localhost:4000';
+    if (req.url?.startsWith("/api")) {
+      return "http://localhost:4000";
     }
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 
@@ -51,14 +51,14 @@ const { stop } = await app.serve(8080);
 Serve0 uses an Express-like API that's clean, chainable, and easy to understand:
 
 ```typescript
-import { serve0 } from '@serve0/core';
+import { serve0 } from "@serve0/core";
 
 const app = serve0();
 
 // Add routes
-app.handle('example.com', {
+app.handle("example.com", {
   route(req) {
-    return 'http://backend:3000';
+    return "http://backend:3000";
   },
 });
 
@@ -85,17 +85,17 @@ interface ProxyPlugin {
 ### Simple Proxy
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { ConsoleLoggerPlugin } from '@serve0/logger';
+import { serve0 } from "@serve0/core";
+import { ConsoleLoggerPlugin } from "@serve0/logger";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    if (req.url?.startsWith('/api')) {
-      return 'http://localhost:4000';
+    if (req.url?.startsWith("/api")) {
+      return "http://localhost:4000";
     }
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 
@@ -107,15 +107,15 @@ const { stop } = await app.serve(8080);
 ### Load Balanced Services
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { RoundRobinBalancerPlugin } from '@serve0/balancer';
+import { serve0 } from "@serve0/core";
+import { RoundRobinBalancerPlugin } from "@serve0/balancer";
 
 const app = serve0();
 
-app.handle('api.example.com', {
+app.handle("api.example.com", {
   route(req) {
     // Load balancer will distribute across these targets
-    return ['http://service1:3000', 'http://service2:3000', 'http://service3:3000'];
+    return ["http://service1:3000", "http://service2:3000", "http://service3:3000"];
   },
 });
 
@@ -149,15 +149,15 @@ npm run docker:prod
 ```typescript
 const app = serve0();
 
-app.handle('example.com', {
+app.handle("example.com", {
   tls: {
-    email: 'admin@example.com',
-    domains: ['example.com', 'www.example.com'],
+    email: "admin@example.com",
+    domains: ["example.com", "www.example.com"],
     staging: true, // Use Let's Encrypt staging
   },
   route(req) {
     // Dynamic routing logic
-    return 'http://backend:3000';
+    return "http://backend:3000";
   },
   middleware: [
     // Custom middleware for this site
@@ -168,14 +168,14 @@ app.handle('example.com', {
 ### Plugin Configuration
 
 ```typescript
-import { ConsoleLoggerPlugin } from '@serve0/logger';
-import { InMemoryMetricsPlugin } from '@serve0/metrics';
-import { RoundRobinBalancerPlugin, LeastConnectionsBalancerPlugin } from '@serve0/balancer';
-import { BasicAuthPlugin, BearerAuthPlugin, ApiKeyAuthPlugin } from '@serve0/auth';
-import { CorsPlugin } from '@serve0/cors';
-import { HealthCheckPlugin } from '@serve0/health';
-import { RateLimitPlugin } from '@serve0/ratelimit';
-import { SecurityPlugin } from '@serve0/security';
+import { ConsoleLoggerPlugin } from "@serve0/logger";
+import { InMemoryMetricsPlugin } from "@serve0/metrics";
+import { RoundRobinBalancerPlugin, LeastConnectionsBalancerPlugin } from "@serve0/balancer";
+import { BasicAuthPlugin, BearerAuthPlugin, ApiKeyAuthPlugin } from "@serve0/auth";
+import { CorsPlugin } from "@serve0/cors";
+import { HealthCheckPlugin } from "@serve0/health";
+import { RateLimitPlugin } from "@serve0/ratelimit";
+import { SecurityPlugin } from "@serve0/security";
 
 // Logging
 new ConsoleLoggerPlugin();
@@ -189,25 +189,25 @@ new LeastConnectionsBalancerPlugin();
 
 // Security
 new BasicAuthPlugin({
-  credentials: { admin: 'secret123' },
+  credentials: { admin: "secret123" },
 });
 
 new BearerAuthPlugin({
-  tokens: ['token1', 'token2'],
+  tokens: ["token1", "token2"],
 });
 
 new ApiKeyAuthPlugin({
-  apiKeys: ['key1', 'key2'],
-  header: 'x-api-key',
+  apiKeys: ["key1", "key2"],
+  header: "x-api-key",
 });
 
 new CorsPlugin({
-  origin: ['https://example.com'],
-  methods: ['GET', 'POST'],
+  origin: ["https://example.com"],
+  methods: ["GET", "POST"],
   credentials: true,
 });
 
-new HealthCheckPlugin({ path: '/health' });
+new HealthCheckPlugin({ path: "/health" });
 
 new RateLimitPlugin({ windowMs: 60000, maxRequests: 100 });
 

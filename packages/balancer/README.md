@@ -11,14 +11,14 @@ npm install @serve0/balancer
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { RoundRobinBalancerPlugin, LeastConnectionsBalancerPlugin } from '@serve0/balancer';
+import { serve0 } from "@serve0/core";
+import { RoundRobinBalancerPlugin, LeastConnectionsBalancerPlugin } from "@serve0/balancer";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    const targets = ['http://localhost:3000', 'http://localhost:3001'];
+    const targets = ["http://localhost:3000", "http://localhost:3001"];
     const balancer = new RoundRobinBalancerPlugin();
     return balancer.getTarget(targets) || targets[0];
   },

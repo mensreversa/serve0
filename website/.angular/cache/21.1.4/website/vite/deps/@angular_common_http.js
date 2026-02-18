@@ -38,10 +38,10 @@ import {
   withNoXsrfProtection,
   withRequestsMadeViaParent,
   withXsrfConfiguration,
-} from './chunk-3FIHZZ3U.js';
-import './chunk-BDVH55WB.js';
-import './chunk-GOMI4DH3.js';
-import './chunk-VUNTEYGF.js';
+} from "./chunk-3FIHZZ3U.js";
+import "./chunk-BDVH55WB.js";
+import "./chunk-GOMI4DH3.js";
+import "./chunk-VUNTEYGF.js";
 export {
   FetchBackend,
   HTTP_INTERCEPTORS,

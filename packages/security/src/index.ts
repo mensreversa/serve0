@@ -1,1 +1,1 @@
-export { SecurityPlugin } from './security.js';
+export { SecurityPlugin } from "./security.js";

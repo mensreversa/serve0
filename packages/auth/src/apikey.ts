@@ -1,9 +1,9 @@
-import { ProxyPlugin, RequestContext } from '@serve0/core';
-import { IncomingMessage, ServerResponse } from 'http';
-import { ApiKeyAuthConfig } from './types.js';
+import { ProxyPlugin, RequestContext } from "@serve0/core";
+import { IncomingMessage, ServerResponse } from "http";
+import { ApiKeyAuthConfig } from "./types.js";
 
 export class ApiKeyAuthPlugin implements ProxyPlugin {
-  name = 'api-key-auth';
+  name = "api-key-auth";
   private config: ApiKeyAuthConfig;
 
   constructor(config: ApiKeyAuthConfig) {
@@ -18,7 +18,7 @@ export class ApiKeyAuthPlugin implements ProxyPlugin {
   }
 
   private validate(req: IncomingMessage): boolean {
-    const headerName = this.config.header || 'x-api-key';
+    const headerName = this.config.header || "x-api-key";
     const apiKey = req.headers[headerName.toLowerCase()];
 
     if (!apiKey) {
@@ -31,7 +31,7 @@ export class ApiKeyAuthPlugin implements ProxyPlugin {
 
   private sendUnauthorized(res: ServerResponse): void {
     res.statusCode = 401;
-    res.setHeader('Content-Type', 'text/plain');
-    res.end('Unauthorized');
+    res.setHeader("Content-Type", "text/plain");
+    res.end("Unauthorized");
   }
 }

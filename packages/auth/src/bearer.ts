@@ -1,9 +1,9 @@
-import { ProxyPlugin, RequestContext } from '@serve0/core';
-import { IncomingMessage, ServerResponse } from 'http';
-import { BearerAuthConfig } from './types.js';
+import { ProxyPlugin, RequestContext } from "@serve0/core";
+import { IncomingMessage, ServerResponse } from "http";
+import { BearerAuthConfig } from "./types.js";
 
 export class BearerAuthPlugin implements ProxyPlugin {
-  name = 'bearer-auth';
+  name = "bearer-auth";
   private config: BearerAuthConfig;
 
   constructor(config: BearerAuthConfig) {
@@ -19,7 +19,7 @@ export class BearerAuthPlugin implements ProxyPlugin {
 
   private validate(req: IncomingMessage): boolean {
     const authHeader = req.headers.authorization;
-    if (!authHeader || !authHeader.startsWith('Bearer ')) {
+    if (!authHeader || !authHeader.startsWith("Bearer ")) {
       return false;
     }
 
@@ -29,8 +29,8 @@ export class BearerAuthPlugin implements ProxyPlugin {
 
   private sendUnauthorized(res: ServerResponse): void {
     res.statusCode = 401;
-    res.setHeader('WWW-Authenticate', `Bearer realm="${this.config.realm || 'Serve0'}"`);
-    res.setHeader('Content-Type', 'text/plain');
-    res.end('Unauthorized');
+    res.setHeader("WWW-Authenticate", `Bearer realm="${this.config.realm || "Serve0"}"`);
+    res.setHeader("Content-Type", "text/plain");
+    res.end("Unauthorized");
   }
 }

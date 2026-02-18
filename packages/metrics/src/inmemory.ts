@@ -1,13 +1,13 @@
-import { Metrics, ProxyPlugin, RequestContext } from '@serve0/core';
+import { Metrics, ProxyPlugin, RequestContext } from "@serve0/core";
 
 export class InMemoryMetricsPlugin implements ProxyPlugin, Metrics {
-  name = 'in-memory-metrics';
+  name = "in-memory-metrics";
   private counters: Map<string, number> = new Map();
   private histograms: Map<string, number[]> = new Map();
   private gauges: Map<string, number> = new Map();
 
-  onRequest?(req: RequestContext['req'], _ctx: RequestContext): Promise<void> {
-    this.increment('requests.total', { method: req.method || 'GET' });
+  onRequest?(req: RequestContext["req"], _ctx: RequestContext): Promise<void> {
+    this.increment("requests.total", { method: req.method || "GET" });
     return Promise.resolve();
   }
 
@@ -36,10 +36,11 @@ export class InMemoryMetricsPlugin implements ProxyPlugin, Metrics {
     const sortedTags = Object.keys(tags)
       .sort()
       .map((k) => `${k}:${tags[k]}`)
-      .join(',');
+      .join(",");
     return `${name}{${sortedTags}}`;
   }
 
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   getSummary(): Record<string, any> {
     return {
       counters: Object.fromEntries(this.counters),

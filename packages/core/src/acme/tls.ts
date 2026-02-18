@@ -2,9 +2,9 @@
  * TLS Certificate Management
  */
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
-import { join } from 'path';
-import { Logger } from '../types.js';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
+import { join } from "path";
+import { Logger } from "../types.js";
 
 export interface Certificate {
   key: string;
@@ -37,7 +37,7 @@ export class FileCertificateManager implements CertificateManager {
     writeFileSync(keyPath, cert.key);
     writeFileSync(certPath, cert.cert);
 
-    this.logger.debug('Saved certificate', { domain, keyPath, certPath });
+    this.logger.debug("Saved certificate", { domain, keyPath, certPath });
   }
 
   loadCertificate(domain: string): Certificate | null {
@@ -50,11 +50,11 @@ export class FileCertificateManager implements CertificateManager {
 
     try {
       return {
-        key: readFileSync(keyPath, 'utf8'),
-        cert: readFileSync(certPath, 'utf8'),
+        key: readFileSync(keyPath, "utf8"),
+        cert: readFileSync(certPath, "utf8"),
       };
     } catch (error) {
-      this.logger.debug('Failed to load certificate', { domain, error });
+      this.logger.debug("Failed to load certificate", { domain, error });
       return null;
     }
   }
@@ -63,7 +63,7 @@ export class FileCertificateManager implements CertificateManager {
     // Simplified validation - in production, parse and check expiration
     try {
       // Basic check: certificate should contain BEGIN CERTIFICATE
-      return cert.cert.includes('BEGIN CERTIFICATE') && cert.key.includes('BEGIN');
+      return cert.cert.includes("BEGIN CERTIFICATE") && cert.key.includes("BEGIN");
     } catch {
       return false;
     }

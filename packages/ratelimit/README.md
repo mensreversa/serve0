@@ -11,14 +11,14 @@ npm install @serve0/ratelimit
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { RateLimitPlugin } from '@serve0/ratelimit';
+import { serve0 } from "@serve0/core";
+import { RateLimitPlugin } from "@serve0/ratelimit";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 

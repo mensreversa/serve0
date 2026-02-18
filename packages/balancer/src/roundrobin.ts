@@ -1,8 +1,8 @@
-import { ProxyRouter } from '@serve0/core';
-import { TargetHealth } from './types.js';
+import { ProxyRouter } from "@serve0/core";
+import { TargetHealth } from "./types.js";
 
 export class RoundRobinBalancerPlugin implements ProxyRouter {
-  name = 'round-robin-balancer';
+  name = "round-robin-balancer";
   private currentIndex: number = 0;
   private healthStatus: Map<string, TargetHealth> = new Map();
 

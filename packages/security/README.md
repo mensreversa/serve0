@@ -11,14 +11,14 @@ npm install @serve0/security
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { SecurityPlugin } from '@serve0/security';
+import { serve0 } from "@serve0/core";
+import { SecurityPlugin } from "@serve0/security";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 

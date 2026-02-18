@@ -11,18 +11,18 @@ npm install @serve0/health
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { HealthCheckPlugin } from '@serve0/health';
+import { serve0 } from "@serve0/core";
+import { HealthCheckPlugin } from "@serve0/health";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 
-app.plugin(new HealthCheckPlugin({ path: '/health' }));
+app.plugin(new HealthCheckPlugin({ path: "/health" }));
 
 await app.serve(8080);
 ```

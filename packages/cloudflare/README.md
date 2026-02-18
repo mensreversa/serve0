@@ -11,8 +11,8 @@ npm install @serve0/cloudflare
 ## Usage
 
 ```typescript
-import { DNSProvider } from '@serve0/core';
-import { CloudflareDnsProvider } from '@serve0/cloudflare';
+import { DNSProvider } from "@serve0/core";
+import { CloudflareDnsProvider } from "@serve0/cloudflare";
 
 // Use with ACME interfaces
 const dnsProvider: DNSProvider = new CloudflareDnsProvider({

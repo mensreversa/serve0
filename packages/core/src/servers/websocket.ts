@@ -1,7 +1,7 @@
-import { createHash } from 'crypto';
-import { request as httpRequest, IncomingMessage } from 'http';
-import { request as httpsRequest } from 'https';
-import { Socket } from 'net';
+import { createHash } from "crypto";
+import { request as httpRequest, IncomingMessage } from "http";
+import { request as httpsRequest } from "https";
+import { Socket } from "net";
 
 export interface WebSocketConfig {
   subprotocols?: string[];
@@ -15,9 +15,9 @@ export interface WebSocketHandler {
 export interface WebSocketConnection {
   send(data: string | Buffer | ArrayBuffer | ArrayBufferView): void;
   close(code?: number, reason?: string): void;
-  on(event: 'message', handler: (data: Buffer) => void): void;
-  on(event: 'close', handler: (code: number, reason: string) => void): void;
-  on(event: 'error', handler: (error: Error) => void): void;
+  on(event: "message", handler: (data: Buffer) => void): void;
+  on(event: "close", handler: (code: number, reason: string) => void): void;
+  on(event: "error", handler: (error: Error) => void): void;
   readyState: number;
   _processFrameData?(data: Buffer): void;
 }
@@ -30,28 +30,22 @@ export const WS_CLOSED = 3;
 /**
  * Proxy WebSocket connection to upstream server
  */
-export async function proxyWebSocket(
-  req: IncomingMessage,
-  socket: Socket,
-  head: Buffer,
-  target: string,
-  config?: WebSocketConfig
-): Promise<void> {
-  const targetUrl = new URL(target + (req.url || ''));
-  const isTls = targetUrl.protocol === 'wss:' || targetUrl.protocol === 'https:';
+export async function proxyWebSocket(req: IncomingMessage, socket: Socket, head: Buffer, target: string, config?: WebSocketConfig): Promise<void> {
+  const targetUrl = new URL(target + (req.url || ""));
+  const isTls = targetUrl.protocol === "wss:" || targetUrl.protocol === "https:";
   const requestFn = isTls ? httpsRequest : httpRequest;
 
   // Prepare headers for upgrade request
   const headers: Record<string, string | string[]> = {
     ...req.headers,
     host: targetUrl.host,
-    connection: 'Upgrade',
-    upgrade: 'websocket',
+    connection: "Upgrade",
+    upgrade: "websocket",
   };
 
   // Add subprotocols if specified
   if (config?.subprotocols && config.subprotocols.length > 0) {
-    headers['sec-websocket-protocol'] = config.subprotocols.join(', ');
+    headers["sec-websocket-protocol"] = config.subprotocols.join(", ");
   }
 
   // Add custom headers
@@ -60,17 +54,17 @@ export async function proxyWebSocket(
   }
 
   const proxyReq = requestFn({
-    protocol: isTls ? 'https:' : 'http:',
+    protocol: isTls ? "https:" : "http:",
     hostname: targetUrl.hostname,
     port: targetUrl.port || (isTls ? 443 : 80),
     path: targetUrl.pathname + targetUrl.search,
-    method: 'GET',
+    method: "GET",
     headers,
   });
 
   let upgradeHandled = false;
 
-  proxyReq.on('upgrade', (proxyRes, proxySocket, proxyHead) => {
+  proxyReq.on("upgrade", (proxyRes, proxySocket, proxyHead) => {
     if (upgradeHandled) return;
     upgradeHandled = true;
 
@@ -81,31 +75,27 @@ export async function proxyWebSocket(
     }
 
     // Send upgrade response to client
-    const responseHeaders = [
-      'HTTP/1.1 101 Switching Protocols',
-      'Upgrade: websocket',
-      'Connection: Upgrade',
-    ];
+    const responseHeaders = ["HTTP/1.1 101 Switching Protocols", "Upgrade: websocket", "Connection: Upgrade"];
 
     // Forward Sec-WebSocket-Accept if present
-    const acceptHeader = proxyRes.headers['sec-websocket-accept'];
+    const acceptHeader = proxyRes.headers["sec-websocket-accept"];
     if (acceptHeader) {
       responseHeaders.push(`Sec-WebSocket-Accept: ${acceptHeader}`);
     }
 
     // Forward subprotocol if negotiated
-    const protocolHeader = proxyRes.headers['sec-websocket-protocol'];
+    const protocolHeader = proxyRes.headers["sec-websocket-protocol"];
     if (protocolHeader) {
       responseHeaders.push(`Sec-WebSocket-Protocol: ${protocolHeader}`);
     }
 
     // Forward extensions if present
-    const extensions = proxyRes.headers['sec-websocket-extensions'];
+    const extensions = proxyRes.headers["sec-websocket-extensions"];
     if (extensions) {
       responseHeaders.push(`Sec-WebSocket-Extensions: ${extensions}`);
     }
 
-    socket.write(responseHeaders.join('\r\n') + '\r\n\r\n');
+    socket.write(responseHeaders.join("\r\n") + "\r\n\r\n");
 
     // Forward any buffered data
     if (head && head.length > 0) {
@@ -129,15 +119,15 @@ export async function proxyWebSocket(
       }
     };
 
-    proxySocket.on('close', cleanup);
-    proxySocket.on('error', cleanup);
-    socket.on('close', cleanup);
-    socket.on('error', cleanup);
+    proxySocket.on("close", cleanup);
+    proxySocket.on("error", cleanup);
+    socket.on("close", cleanup);
+    socket.on("error", cleanup);
   });
 
-  proxyReq.on('error', (error) => {
+  proxyReq.on("error", (error) => {
     if (!upgradeHandled) {
-      console.error('WebSocket proxy error:', error);
+      console.error("WebSocket proxy error:", error);
       try {
         socket.destroy();
       } catch {
@@ -146,7 +136,7 @@ export async function proxyWebSocket(
     }
   });
 
-  proxyReq.on('response', (res) => {
+  proxyReq.on("response", (res) => {
     if (!upgradeHandled && res.statusCode !== 101) {
       console.error(`WebSocket upgrade failed: ${res.statusCode} ${res.statusMessage}`);
       socket.destroy();
@@ -162,50 +152,42 @@ export async function proxyWebSocket(
 export function createWebSocketHandler(handler: WebSocketHandler) {
   return async (req: IncomingMessage, socket: Socket, head: Buffer): Promise<void> => {
     try {
-      if (req.headers.upgrade?.toLowerCase() !== 'websocket') {
-        socket.write('HTTP/1.1 400 Bad Request\r\n\r\n');
+      if (req.headers.upgrade?.toLowerCase() !== "websocket") {
+        socket.write("HTTP/1.1 400 Bad Request\r\n\r\n");
         socket.destroy();
         return;
       }
 
-      const key = req.headers['sec-websocket-key'];
+      const key = req.headers["sec-websocket-key"];
       if (!key) {
-        socket.write('HTTP/1.1 400 Bad Request\r\n\r\n');
+        socket.write("HTTP/1.1 400 Bad Request\r\n\r\n");
         socket.destroy();
         return;
       }
 
-      const connection = createWebSocketConnection(
-        socket,
-        key,
-        req.headers['sec-websocket-protocol']
-      );
+      const connection = createWebSocketConnection(socket, key, req.headers["sec-websocket-protocol"]);
       const accept = generateAccept(key);
 
-      const responseHeaders = [
-        'HTTP/1.1 101 Switching Protocols',
-        'Upgrade: websocket',
-        'Connection: Upgrade',
-        `Sec-WebSocket-Accept: ${accept}`,
-      ];
+      const responseHeaders = ["HTTP/1.1 101 Switching Protocols", "Upgrade: websocket", "Connection: Upgrade", `Sec-WebSocket-Accept: ${accept}`];
 
-      const protocol = req.headers['sec-websocket-protocol'];
+      const protocol = req.headers["sec-websocket-protocol"];
       if (protocol) {
         responseHeaders.push(`Sec-WebSocket-Protocol: ${protocol}`);
       }
 
-      socket.write(responseHeaders.join('\r\n') + '\r\n\r\n');
+      socket.write(responseHeaders.join("\r\n") + "\r\n\r\n");
 
       // Process any buffered data (first WebSocket frame)
       if (head && head.length > 0) {
         // Feed the head buffer into the connection's frame processor
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
         (connection as any)._processFrameData(head);
       }
 
       // Call user handler
       await handler(connection, req);
     } catch (error) {
-      console.error('WebSocket server error:', error);
+      console.error("WebSocket server error:", error);
       try {
         socket.destroy();
       } catch {
@@ -218,11 +200,7 @@ export function createWebSocketHandler(handler: WebSocketHandler) {
 /**
  * Create a WebSocket connection wrapper
  */
-function createWebSocketConnection(
-  socket: Socket,
-  _key: string,
-  _protocol?: string | string[]
-): WebSocketConnection {
+function createWebSocketConnection(socket: Socket, _key: string, _protocol?: string | string[]): WebSocketConnection {
   let readyState = WS_READY;
   const messageHandlers: Array<(data: Buffer) => void> = [];
   const closeHandlers: Array<(code: number, reason: string) => void> = [];
@@ -230,7 +208,7 @@ function createWebSocketConnection(
   let frameBuffer = Buffer.alloc(0);
 
   // Handle incoming data (WebSocket frames)
-  socket.on('data', (data: Buffer) => {
+  socket.on("data", (data: Buffer) => {
     frameBuffer = Buffer.concat([frameBuffer, data]);
     _processFrames();
   });
@@ -260,10 +238,7 @@ function createWebSocketConnection(
       // Close frame
       if (opcode === 0x8) {
         const code = payloadLength >= 2 ? frameBuffer.readUInt16BE(headerLength + maskKey) : 1000;
-        const reason =
-          payloadLength > 2
-            ? frameBuffer.toString('utf8', headerLength + maskKey + 2, totalLength)
-            : '';
+        const reason = payloadLength > 2 ? frameBuffer.toString("utf8", headerLength + maskKey + 2, totalLength) : "";
         readyState = WS_CLOSED;
         closeHandlers.forEach((h) => h(code, reason));
         socket.destroy();
@@ -299,8 +274,8 @@ function createWebSocketConnection(
       let buffer: Buffer;
       if (Buffer.isBuffer(data)) {
         buffer = data;
-      } else if (typeof data === 'string') {
-        buffer = Buffer.from(data, 'utf8');
+      } else if (typeof data === "string") {
+        buffer = Buffer.from(data, "utf8");
       } else if (data instanceof ArrayBuffer) {
         buffer = Buffer.from(data);
       } else {
@@ -314,7 +289,7 @@ function createWebSocketConnection(
       socket.write(frame);
     },
 
-    close(code: number = 1000, reason: string = '') {
+    close(code: number = 1000, reason: string = "") {
       if (readyState === WS_CLOSED || readyState === WS_CLOSING) return;
 
       readyState = WS_CLOSING;
@@ -323,7 +298,7 @@ function createWebSocketConnection(
       if (reason) {
         closeFrame[1] = 2 + Buffer.byteLength(reason);
         closeFrame.writeUInt16BE(code, 2);
-        closeFrame.write(reason, 4, 'utf8');
+        closeFrame.write(reason, 4, "utf8");
       } else {
         closeFrame[1] = 2;
         closeFrame.writeUInt16BE(code, 2);
@@ -333,12 +308,13 @@ function createWebSocketConnection(
       socket.destroy();
     },
 
-    on(event: 'message' | 'close' | 'error', handler: any) {
-      if (event === 'message') {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    on(event: "message" | "close" | "error", handler: any) {
+      if (event === "message") {
         messageHandlers.push(handler);
-      } else if (event === 'close') {
+      } else if (event === "close") {
         closeHandlers.push(handler);
-      } else if (event === 'error') {
+      } else if (event === "error") {
         errorHandlers.push(handler);
       }
     },
@@ -353,21 +329,21 @@ function createWebSocketConnection(
     _processFrames();
   };
 
-  socket.on('error', (error: Error) => {
+  socket.on("error", (error: Error) => {
     errorHandlers.forEach((h) => h(error));
   });
 
-  socket.on('close', () => {
+  socket.on("close", () => {
     readyState = WS_CLOSED;
-    closeHandlers.forEach((h) => h(1006, 'Connection closed'));
+    closeHandlers.forEach((h) => h(1006, "Connection closed"));
   });
 
   return connection;
 }
 
 function generateAccept(key: string): string {
-  const WS_MAGIC = '258EAFA5-E914-47DA-95CA-C5AB0DC85B11';
-  return createHash('sha1')
+  const WS_MAGIC = "258EAFA5-E914-47DA-95CA-C5AB0DC85B11";
+  return createHash("sha1")
     .update(key + WS_MAGIC)
-    .digest('base64');
+    .digest("base64");
 }

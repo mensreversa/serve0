@@ -11,21 +11,21 @@ npm install @serve0/cors
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { CorsPlugin } from '@serve0/cors';
+import { serve0 } from "@serve0/core";
+import { CorsPlugin } from "@serve0/cors";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 
 app.plugin(
   new CorsPlugin({
-    origin: ['https://example.com'],
-    methods: ['GET', 'POST'],
+    origin: ["https://example.com"],
+    methods: ["GET", "POST"],
     credentials: true,
   })
 );

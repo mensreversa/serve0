@@ -1,10 +1,10 @@
-import cluster from 'cluster';
-import { createServer, IncomingMessage, ServerResponse } from 'http';
-import { createServer as createHttp2Server, Http2ServerRequest, Http2ServerResponse } from 'http2';
-import { cpus } from 'os';
-import { handleRequest } from './servers/http.js';
-import { createWebSocketHandler, proxyWebSocket } from './servers/websocket.js';
-import { ProxyContext, ProxyPlugin, SiteConfig } from './types.js';
+import cluster from "cluster";
+import { createServer, IncomingMessage, ServerResponse } from "http";
+import { createServer as createHttp2Server, Http2ServerRequest, Http2ServerResponse } from "http2";
+import { cpus } from "os";
+import { handleRequest } from "./servers/http.js";
+import { createWebSocketHandler, proxyWebSocket } from "./servers/websocket.js";
+import { ProxyContext, ProxyPlugin, SiteConfig } from "./types.js";
 
 export interface ServeOptions {
   host?: string;
@@ -19,10 +19,9 @@ export class Serve0 {
   private sites: SiteConfig[] = [];
   private plugins: ProxyPlugin[] = [];
   private ctx: ProxyContext | null = null;
-  private server: ReturnType<typeof createServer> | ReturnType<typeof createHttp2Server> | null =
-    null;
+  private server: ReturnType<typeof createServer> | ReturnType<typeof createHttp2Server> | null = null;
 
-  handle(domain: string, config: Omit<SiteConfig, 'domain'>): this {
+  handle(domain: string, config: Omit<SiteConfig, "domain">): this {
     this.sites.push({ domain, ...config });
     return this;
   }
@@ -54,18 +53,13 @@ export class Serve0 {
     };
 
     const http2Handler = async (req: Http2ServerRequest, res: Http2ServerResponse) => {
-      if (this.ctx)
-        await handleRequest(
-          req as unknown as IncomingMessage,
-          res as unknown as ServerResponse,
-          this.ctx
-        );
+      if (this.ctx) await handleRequest(req as unknown as IncomingMessage, res as unknown as ServerResponse, this.ctx);
     };
 
     this.server = options?.http2 ? createHttp2Server({}, http2Handler) : createServer(http1Handler);
 
     if (!options?.http2) {
-      this.server.on('upgrade', async (req, socket, head) => {
+      this.server.on("upgrade", async (req, socket, head) => {
         if (!this.ctx) return;
         try {
           const site = this.findMatchingSite(req as IncomingMessage);
@@ -82,15 +76,9 @@ export class Serve0 {
             socket.destroy();
             return;
           }
-          await proxyWebSocket(
-            req as IncomingMessage,
-            socket,
-            head,
-            target,
-            site.websocket?.config
-          );
+          await proxyWebSocket(req as IncomingMessage, socket, head, target, site.websocket?.config);
         } catch (error) {
-          console.error('WebSocket upgrade error:', error);
+          console.error("WebSocket upgrade error:", error);
           try {
             socket.destroy();
           } catch {
@@ -101,33 +89,26 @@ export class Serve0 {
     }
 
     if (options?.cluster?.enabled && cluster.isPrimary) {
-      const workerCount =
-        options.cluster.workers && options.cluster.workers > 0
-          ? options.cluster.workers
-          : cpus().length;
+      const workerCount = options.cluster.workers && options.cluster.workers > 0 ? options.cluster.workers : cpus().length;
       for (let i = 0; i < workerCount; i++) cluster.fork();
-      cluster.on('exit', () => cluster.fork());
-      console.log(
-        `Serve0 primary ${process.pid} started ${workerCount} workers on ${options?.host || '0.0.0.0'}:${port}`
-      );
+      cluster.on("exit", () => cluster.fork());
+      console.log(`Serve0 primary ${process.pid} started ${workerCount} workers on ${options?.host || "0.0.0.0"}:${port}`);
       return {
         stop: async () => {
           /* Primary doesn't stop workers directly */
         },
         handleRequest: async () => {
-          throw new Error('Not supported in primary cluster mode');
+          throw new Error("Not supported in primary cluster mode");
         },
         handleUpgrade: async () => {
-          throw new Error('Not supported in primary cluster mode');
+          throw new Error("Not supported in primary cluster mode");
         },
       };
     }
 
     return new Promise((resolve, reject) => {
-      this.server?.listen(port, options?.host || '0.0.0.0', () => {
-        console.log(
-          `Serve0 started on ${options?.host || '0.0.0.0'}:${port}${options?.http2 ? ' [HTTP/2]' : ''}`
-        );
+      this.server?.listen(port, options?.host || "0.0.0.0", () => {
+        console.log(`Serve0 started on ${options?.host || "0.0.0.0"}:${port}${options?.http2 ? " [HTTP/2]" : ""}`);
         resolve({
           stop: async () => {
             return new Promise<void>((stopResolve) => {
@@ -135,16 +116,16 @@ export class Serve0 {
             });
           },
           handleRequest: async (req: IncomingMessage, res: ServerResponse) => {
-            if (!this.ctx) throw new Error('Serve0 context not initialized');
+            if (!this.ctx) throw new Error("Serve0 context not initialized");
             await handleRequest(req, res, this.ctx);
           },
           handleUpgrade: async (req: IncomingMessage, socket: any, head: Buffer) => {
-            if (!this.ctx) throw new Error('Serve0 context not initialized');
+            if (!this.ctx) throw new Error("Serve0 context not initialized");
             await this.handleUpgrade(req, socket, head);
           },
         });
       });
-      this.server?.on('error', reject);
+      this.server?.on("error", reject);
     });
   }
 
@@ -155,7 +136,7 @@ export class Serve0 {
     return (
       this.ctx.sites.find((site) => {
         if (site.domain === host) return true;
-        if (site.domain.startsWith('*.')) return host.endsWith(site.domain.slice(2));
+        if (site.domain.startsWith("*.")) return host.endsWith(site.domain.slice(2));
         return false;
       }) || null
     );
@@ -180,7 +161,7 @@ export class Serve0 {
       }
       await proxyWebSocket(req, socket, head, target, site.websocket?.config);
     } catch (error) {
-      console.error('WebSocket upgrade error:', error);
+      console.error("WebSocket upgrade error:", error);
       try {
         socket.destroy();
       } catch {

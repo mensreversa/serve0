@@ -1,5 +1,5 @@
-import React from 'react';
-import { AbsoluteFill, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import React from "react";
+import { AbsoluteFill, spring, useCurrentFrame, useVideoConfig } from "remotion";
 
 const FeatureItem: React.FC<{ text: string; delay: number }> = ({ text, delay }) => {
   const frame = useCurrentFrame();
@@ -13,10 +13,10 @@ const FeatureItem: React.FC<{ text: string; delay: number }> = ({ text, delay })
         opacity,
         transform: `translateX(${translateX}px)`,
         fontSize: 60,
-        margin: '20px 0',
-        color: '#fff',
-        fontFamily: 'monospace',
-        borderLeft: '5px solid #44f',
+        margin: "20px 0",
+        color: "#fff",
+        fontFamily: "monospace",
+        borderLeft: "5px solid #44f",
         paddingLeft: 20,
       }}
     >
@@ -27,7 +27,7 @@ const FeatureItem: React.FC<{ text: string; delay: number }> = ({ text, delay })
 
 export const Features: React.FC = () => {
   return (
-    <AbsoluteFill style={{ justifyContent: 'center', alignItems: 'flex-start', paddingLeft: 200 }}>
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "flex-start", paddingLeft: 200 }}>
       <FeatureItem text="Programmable Gateway" delay={0} />
       <FeatureItem text="Modular Middleware" delay={15} />
       <FeatureItem text="Distributed Auth" delay={30} />

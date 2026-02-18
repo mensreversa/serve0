@@ -1,8 +1,8 @@
-import { ProxyRouter } from '@serve0/core';
-import { TargetHealth } from './types.js';
+import { ProxyRouter } from "@serve0/core";
+import { TargetHealth } from "./types.js";
 
 export class LeastConnectionsBalancerPlugin implements ProxyRouter {
-  name = 'least-connections-balancer';
+  name = "least-connections-balancer";
   private connectionCounts: Map<string, number> = new Map();
   private healthStatus: Map<string, TargetHealth> = new Map();
 

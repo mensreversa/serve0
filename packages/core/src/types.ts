@@ -1,5 +1,5 @@
-import { IncomingMessage, ServerResponse } from 'http';
-import { WebSocketConfig, WebSocketHandler } from './servers/websocket.js';
+import { IncomingMessage, ServerResponse } from "http";
+import { WebSocketConfig, WebSocketHandler } from "./servers/websocket.js";
 
 export interface RequestContext {
   req: IncomingMessage;

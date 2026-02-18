@@ -1,7 +1,7 @@
-import { createRequire } from 'module';
-import './chunk-6DU2HRTW.js';
-import { getDOM } from './chunk-DLRFSN7B.js';
-import './chunk-EV7XQRJH.js';
+import { createRequire } from "module";
+import "./chunk-6DU2HRTW.js";
+import { getDOM } from "./chunk-DLRFSN7B.js";
+import "./chunk-EV7XQRJH.js";
 import {
   BrowserDomAdapter,
   BrowserGetTestability,
@@ -38,9 +38,9 @@ import {
   withI18nSupport,
   withIncrementalHydration,
   withNoHttpTransferCache,
-} from './chunk-QKEVLCJI.js';
-import './chunk-W6MOMGDK.js';
-import './chunk-WBNPEG4W.js';
+} from "./chunk-QKEVLCJI.js";
+import "./chunk-W6MOMGDK.js";
+import "./chunk-WBNPEG4W.js";
 const require = createRequire(import.meta.url);
 export {
   BrowserModule,

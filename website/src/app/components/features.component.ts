@@ -1,19 +1,10 @@
-import { Component } from '@angular/core';
-import { NgIconComponent, provideIcons } from '@ng-icons/core';
-import {
-  lucideCode,
-  lucideCpu,
-  lucideGlobe,
-  lucideLayers,
-  lucideLock,
-  lucideShield,
-  lucideUnlock,
-  lucideZap,
-} from '@ng-icons/lucide';
-import { CodeComponent } from '../shared/components/code.component';
+import { Component } from "@angular/core";
+import { NgIconComponent, provideIcons } from "@ng-icons/core";
+import { lucideCode, lucideCpu, lucideGlobe, lucideLayers, lucideLock, lucideShield, lucideUnlock, lucideZap } from "@ng-icons/lucide";
+import { CodeComponent } from "../shared/components/code.component";
 
 @Component({
-  selector: 'app-features',
+  selector: "app-features",
   standalone: true,
   template: `
     <section id="features" class="relative z-10 py-20 px-6 bg-black">
@@ -33,10 +24,7 @@ import { CodeComponent } from '../shared/components/code.component';
               <div class="w-12 h-12 mb-4 border border-white/20 flex items-center justify-center">
                 <ng-icon name="lucideGlobe" size="24" class="text-white" />
               </div>
-              <p class="text-white/60 text-xs font-mono leading-relaxed">
-                Designed for global distribution. Low-latency request routing and edge-side
-                processing.
-              </p>
+              <p class="text-white/60 text-xs font-mono leading-relaxed">Designed for global distribution. Low-latency request routing and edge-side processing.</p>
             </div>
           </div>
 
@@ -48,10 +36,7 @@ import { CodeComponent } from '../shared/components/code.component';
               <div class="w-12 h-12 mb-4 border border-white/20 flex items-center justify-center">
                 <ng-icon name="lucideCode" size="24" class="text-white" />
               </div>
-              <p class="text-white/60 text-xs font-mono leading-relaxed">
-                Write your proxy logic in TypeScript. Full type safety for requests, headers, and
-                bodies.
-              </p>
+              <p class="text-white/60 text-xs font-mono leading-relaxed">Write your proxy logic in TypeScript. Full type safety for requests, headers, and bodies.</p>
             </div>
           </div>
 
@@ -63,10 +48,7 @@ import { CodeComponent } from '../shared/components/code.component';
               <div class="w-12 h-12 mb-4 border border-white/20 flex items-center justify-center">
                 <ng-icon name="lucideLock" size="24" class="text-white" />
               </div>
-              <p class="text-white/60 text-xs font-mono leading-relaxed">
-                Advanced security by default. OIDC, API Keys, and mTLS built directly into the
-                gateway.
-              </p>
+              <p class="text-white/60 text-xs font-mono leading-relaxed">Advanced security by default. OIDC, API Keys, and mTLS built directly into the gateway.</p>
             </div>
           </div>
         </div>
@@ -77,9 +59,7 @@ import { CodeComponent } from '../shared/components/code.component';
           <app-code title="[PROXY_MIDDLEWARE]" [code]="middlewareCode" language="typescript" />
         </div>
 
-        <p class="text-white/50 text-xs font-mono text-center mb-10">
-          // more plugins and protocols coming
-        </p>
+        <p class="text-white/50 text-xs font-mono text-center mb-10">// more plugins and protocols coming</p>
 
         <div class="text-center">
           <div class="max-w-3xl mx-auto">

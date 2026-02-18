@@ -11,14 +11,14 @@ npm install @serve0/metrics
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { InMemoryMetricsPlugin } from '@serve0/metrics';
+import { serve0 } from "@serve0/core";
+import { InMemoryMetricsPlugin } from "@serve0/metrics";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 

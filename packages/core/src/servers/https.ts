@@ -1,7 +1,7 @@
-import { IncomingMessage, ServerResponse } from 'http';
-import { createServer as createHttpsServer, Server } from 'https';
-import { ProxyContext } from '../types.js';
-import { handleRequest } from './http.js';
+import { IncomingMessage, ServerResponse } from "http";
+import { createServer as createHttpsServer, Server } from "https";
+import { ProxyContext } from "../types.js";
+import { handleRequest } from "./http.js";
 
 export interface HttpsServerOptions {
   key: string;

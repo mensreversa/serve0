@@ -1,5 +1,5 @@
-import { ProxyPlugin, RequestContext } from '@serve0/core';
-import { IncomingMessage, ServerResponse } from 'http';
+import { ProxyPlugin, RequestContext } from "@serve0/core";
+import { IncomingMessage, ServerResponse } from "http";
 
 export interface RateLimitConfig {
   windowMs?: number;
@@ -7,7 +7,7 @@ export interface RateLimitConfig {
 }
 
 export class RateLimitPlugin implements ProxyPlugin {
-  name = 'rate-limit';
+  name = "rate-limit";
   private requestCounts: Map<string, { count: number; resetTime: number }> = new Map();
   private windowMs: number;
   private maxRequests: number;
@@ -30,11 +30,11 @@ export class RateLimitPlugin implements ProxyPlugin {
 
       if (clientData.count > this.maxRequests) {
         ctx.res.statusCode = 429;
-        ctx.res.setHeader('Content-Type', 'application/json');
-        ctx.res.setHeader('Retry-After', Math.ceil((clientData.resetTime - now) / 1000).toString());
+        ctx.res.setHeader("Content-Type", "application/json");
+        ctx.res.setHeader("Retry-After", Math.ceil((clientData.resetTime - now) / 1000).toString());
         ctx.res.end(
           JSON.stringify({
-            error: 'Too Many Requests',
+            error: "Too Many Requests",
             retryAfter: Math.ceil((clientData.resetTime - now) / 1000),
           })
         );
@@ -44,10 +44,6 @@ export class RateLimitPlugin implements ProxyPlugin {
   }
 
   private getClientIp(req: IncomingMessage): string {
-    return (
-      (req.headers['x-forwarded-for'] as string)?.split(',')[0]?.trim() ||
-      (req.socket?.remoteAddress as string) ||
-      'unknown'
-    );
+    return (req.headers["x-forwarded-for"] as string)?.split(",")[0]?.trim() || (req.socket?.remoteAddress as string) || "unknown";
   }
 }

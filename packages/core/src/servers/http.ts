@@ -1,7 +1,7 @@
-import { request as httpRequest, IncomingMessage, ServerResponse } from 'http';
-import { request as httpsRequest } from 'https';
-import { pipeline } from 'stream';
-import { Middleware, ProxyContext, RequestContext, SiteConfig } from '../types.js';
+import { request as httpRequest, IncomingMessage, ServerResponse } from "http";
+import { request as httpsRequest } from "https";
+import { pipeline } from "stream";
+import { Middleware, ProxyContext, RequestContext, SiteConfig } from "../types.js";
 
 export function findMatchingSite(req: IncomingMessage, sites: SiteConfig[]): SiteConfig | null {
   const host = req.headers.host;
@@ -9,30 +9,25 @@ export function findMatchingSite(req: IncomingMessage, sites: SiteConfig[]): Sit
   return (
     sites.find((site) => {
       if (site.domain === host) return true;
-      if (site.domain.startsWith('*.')) return host.endsWith(site.domain.slice(2));
+      if (site.domain.startsWith("*.")) return host.endsWith(site.domain.slice(2));
       return false;
     }) || null
   );
 }
 
-export function normalizeHeaders(
-  headers: Record<string, string | string[] | undefined>
-): Record<string, string> {
+export function normalizeHeaders(headers: Record<string, string | string[] | undefined>): Record<string, string> {
   const normalized: Record<string, string> = {};
   for (const [key, value] of Object.entries(headers)) {
-    if (typeof value === 'string') {
+    if (typeof value === "string") {
       normalized[key.toLowerCase()] = value;
     } else if (Array.isArray(value)) {
-      normalized[key.toLowerCase()] = value.join(', ');
+      normalized[key.toLowerCase()] = value.join(", ");
     }
   }
   return normalized;
 }
 
-export async function executeMiddleware(
-  ctx: RequestContext,
-  middleware: Middleware[]
-): Promise<void> {
+export async function executeMiddleware(ctx: RequestContext, middleware: Middleware[]): Promise<void> {
   let index = 0;
   const next = async (): Promise<void> => {
     if (index < middleware.length) await middleware[index++](ctx, next);
@@ -43,12 +38,12 @@ export async function executeMiddleware(
 export async function proxyRequest(ctx: RequestContext, target: string): Promise<void> {
   const { req, res } = ctx;
   const targetUrl = new URL(target);
-  const requestFn = targetUrl.protocol === 'https:' ? httpsRequest : httpRequest;
+  const requestFn = targetUrl.protocol === "https:" ? httpsRequest : httpRequest;
 
   const proxyReq = requestFn(
     {
       hostname: targetUrl.hostname,
-      port: targetUrl.port || (targetUrl.protocol === 'https:' ? 443 : 80),
+      port: targetUrl.port || (targetUrl.protocol === "https:" ? 443 : 80),
       path: ctx.url.pathname + ctx.url.search,
       method: req.method,
       headers: { ...ctx.headers, host: targetUrl.host },
@@ -70,9 +65,9 @@ export async function proxyRequest(ctx: RequestContext, target: string): Promise
     }
   );
 
-  proxyReq.on('error', () => {
+  proxyReq.on("error", () => {
     res.statusCode = 502;
-    res.end('Bad Gateway');
+    res.end("Bad Gateway");
   });
 
   pipeline(req, proxyReq, () => {
@@ -80,18 +75,14 @@ export async function proxyRequest(ctx: RequestContext, target: string): Promise
   });
 }
 
-export async function handleRequest(
-  req: IncomingMessage,
-  res: ServerResponse,
-  ctx: ProxyContext
-): Promise<void> {
+export async function handleRequest(req: IncomingMessage, res: ServerResponse, ctx: ProxyContext): Promise<void> {
   try {
-    const url = new URL(req.url || '/', `http://${req.headers.host}`);
+    const url = new URL(req.url || "/", `http://${req.headers.host}`);
     const requestCtx: RequestContext = {
       req,
       res,
       url,
-      method: req.method || 'GET',
+      method: req.method || "GET",
       headers: normalizeHeaders(req.headers),
       startTime: Date.now(),
     };
@@ -99,7 +90,7 @@ export async function handleRequest(
     const site = findMatchingSite(req, ctx.sites);
     if (!site) {
       res.statusCode = 404;
-      res.end('Site not found');
+      res.end("Site not found");
       return;
     }
 
@@ -116,7 +107,7 @@ export async function handleRequest(
     const target = await site.route(req);
     if (!target) {
       res.statusCode = 404;
-      res.end('No route found');
+      res.end("No route found");
       return;
     }
 
@@ -126,8 +117,8 @@ export async function handleRequest(
 
     await proxyRequest(requestCtx, target);
   } catch (error) {
-    console.error('Request error:', error);
+    console.error("Request error:", error);
     res.statusCode = 500;
-    res.end('Internal Server Error');
+    res.end("Internal Server Error");
   }
 }

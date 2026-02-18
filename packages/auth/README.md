@@ -11,38 +11,38 @@ npm install @serve0/auth
 ## Usage
 
 ```typescript
-import { serve0 } from '@serve0/core';
-import { BasicAuthPlugin, BearerAuthPlugin, ApiKeyAuthPlugin } from '@serve0/auth';
+import { serve0 } from "@serve0/core";
+import { BasicAuthPlugin, BearerAuthPlugin, ApiKeyAuthPlugin } from "@serve0/auth";
 
 const app = serve0();
 
-app.handle('localhost', {
+app.handle("localhost", {
   route(req) {
-    return 'http://localhost:3000';
+    return "http://localhost:3000";
   },
 });
 
 // Basic authentication
 app.plugin(
   new BasicAuthPlugin({
-    credentials: { username: 'password' },
-    realm: 'My Realm',
+    credentials: { username: "password" },
+    realm: "My Realm",
   })
 );
 
 // Bearer token authentication
 app.plugin(
   new BearerAuthPlugin({
-    tokens: ['token1', 'token2'],
-    realm: 'My Realm',
+    tokens: ["token1", "token2"],
+    realm: "My Realm",
   })
 );
 
 // API Key authentication
 app.plugin(
   new ApiKeyAuthPlugin({
-    apiKeys: ['key1', 'key2'],
-    header: 'x-api-key',
+    apiKeys: ["key1", "key2"],
+    header: "x-api-key",
   })
 );
 
