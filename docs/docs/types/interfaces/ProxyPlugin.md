@@ -1,6 +1,6 @@
 # Interface: ProxyPlugin
 
-Defined in: [packages/core/src/types.ts:33](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/types.ts#L33)
+Defined in: [packages/core/src/types.ts:33](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L33)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:33](https://github.com/mensreversa/serve
 
 > **name**: `string`
 
-Defined in: [packages/core/src/types.ts:34](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/types.ts#L34)
+Defined in: [packages/core/src/types.ts:34](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L34)
 
 ## Methods
 
@@ -16,7 +16,7 @@ Defined in: [packages/core/src/types.ts:34](https://github.com/mensreversa/serve
 
 > `optional` **onRequest**(`req`, `ctx`): `Promise`\<`void` \| `ServerResponse`\<`IncomingMessage`\>\>
 
-Defined in: [packages/core/src/types.ts:36](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/types.ts#L36)
+Defined in: [packages/core/src/types.ts:36](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L36)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [packages/core/src/types.ts:36](https://github.com/mensreversa/serve
 
 > `optional` **setup**(`ctx`): `void` \| `Promise`\<`void`\>
 
-Defined in: [packages/core/src/types.ts:35](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/types.ts#L35)
+Defined in: [packages/core/src/types.ts:35](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L35)
 
 #### Parameters
 

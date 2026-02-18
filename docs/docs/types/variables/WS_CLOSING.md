@@ -2,4 +2,4 @@
 
 > `const` **WS\_CLOSING**: `2` = `2`
 
-Defined in: [packages/core/src/servers/websocket.ts:27](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/servers/websocket.ts#L27)
+Defined in: [packages/core/src/servers/websocket.ts:27](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/servers/websocket.ts#L27)

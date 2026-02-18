@@ -1,6 +1,6 @@
 # Class: HttpChallengeHandler
 
-Defined in: [packages/core/src/acme/http.ts:15](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/http.ts#L15)
+Defined in: [packages/core/src/acme/http.ts:15](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/http.ts#L15)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/acme/http.ts:15](https://github.com/mensreversa/s
 
 > **new HttpChallengeHandler**(`config`, `logger`): `HttpChallengeHandler`
 
-Defined in: [packages/core/src/acme/http.ts:20](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/http.ts#L20)
+Defined in: [packages/core/src/acme/http.ts:20](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/http.ts#L20)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [packages/core/src/acme/http.ts:20](https://github.com/mensreversa/s
 
 > **calculateThumbprint**(`accountKey`): `string`
 
-Defined in: [packages/core/src/acme/http.ts:72](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/http.ts#L72)
+Defined in: [packages/core/src/acme/http.ts:72](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/http.ts#L72)
 
 Calculate account thumbprint
 
@@ -50,7 +50,7 @@ Calculate account thumbprint
 
 > **createKeyAuthorization**(`token`, `accountThumbprint`): `string`
 
-Defined in: [packages/core/src/acme/http.ts:65](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/http.ts#L65)
+Defined in: [packages/core/src/acme/http.ts:65](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/http.ts#L65)
 
 Create key authorization for challenge
 
@@ -74,7 +74,7 @@ Create key authorization for challenge
 
 > **getChallenge**(`token`): `string` \| `null`
 
-Defined in: [packages/core/src/acme/http.ts:49](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/http.ts#L49)
+Defined in: [packages/core/src/acme/http.ts:49](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/http.ts#L49)
 
 Get challenge response
 
@@ -94,7 +94,7 @@ Get challenge response
 
 > **storeChallenge**(`token`, `keyAuthorization`): `Promise`\<`void`\>
 
-Defined in: [packages/core/src/acme/http.ts:32](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/http.ts#L32)
+Defined in: [packages/core/src/acme/http.ts:32](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/http.ts#L32)
 
 Store challenge response for HTTP-01 validation
 

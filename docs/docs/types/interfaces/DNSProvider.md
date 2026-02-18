@@ -1,6 +1,6 @@
 # Interface: DNSProvider
 
-Defined in: [packages/core/src/acme/dns.ts:5](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/dns.ts#L5)
+Defined in: [packages/core/src/acme/dns.ts:5](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/dns.ts#L5)
 
 DNS Challenge Provider Interface
 
@@ -10,7 +10,7 @@ DNS Challenge Provider Interface
 
 > **name**: `string`
 
-Defined in: [packages/core/src/acme/dns.ts:9](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/dns.ts#L9)
+Defined in: [packages/core/src/acme/dns.ts:9](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/dns.ts#L9)
 
 Provider name
 
@@ -20,7 +20,7 @@ Provider name
 
 > **createTxtRecord**(`domain`, `name`, `value`): `Promise`\<`void`\>
 
-Defined in: [packages/core/src/acme/dns.ts:14](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/dns.ts#L14)
+Defined in: [packages/core/src/acme/dns.ts:14](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/dns.ts#L14)
 
 Create a TXT record for ACME DNS-01 challenge
 
@@ -48,7 +48,7 @@ Create a TXT record for ACME DNS-01 challenge
 
 > **deleteTxtRecord**(`domain`, `name`): `Promise`\<`void`\>
 
-Defined in: [packages/core/src/acme/dns.ts:19](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/dns.ts#L19)
+Defined in: [packages/core/src/acme/dns.ts:19](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/dns.ts#L19)
 
 Delete a TXT record
 
@@ -72,7 +72,7 @@ Delete a TXT record
 
 > **hasTxtRecord**(`domain`, `name`, `value`): `Promise`\<`boolean`\>
 
-Defined in: [packages/core/src/acme/dns.ts:24](https://github.com/mensreversa/serve0/blob/7c628817bb1f94d3c35bc3a6d506b03f1e1bc482/packages/core/src/acme/dns.ts#L24)
+Defined in: [packages/core/src/acme/dns.ts:24](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/acme/dns.ts#L24)
 
 Check if a TXT record exists
 
