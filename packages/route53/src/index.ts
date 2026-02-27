@@ -53,13 +53,13 @@ export class Route53Provider implements DNSProvider {
     );
   }
 
-  async deleteTxtRecord(domain: string, name: string): Promise<void> {
+  async deleteTxtRecord(_domain: string, _name: string): Promise<void> {
     // Note: Deleting requires the exact current value in Route53 ChangeBatch.
     // Usually UPSERT is enough for ACME flow, but we can implement a lookup if needed.
     // For now, let's keep it simple as requested.
   }
 
-  async hasTxtRecord(domain: string, name: string, value: string): Promise<boolean> {
+  async hasTxtRecord(_domain: string, _name: string, _value: string): Promise<boolean> {
     // Lookup logic would go here
     return false;
   }
