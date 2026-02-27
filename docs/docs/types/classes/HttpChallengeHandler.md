@@ -1,6 +1,6 @@
 # Class: HttpChallengeHandler
 
-Defined in: packages/core/src/acme/http.ts:15
+Defined in: [packages/core/src/acme/http.ts:15](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/http.ts#L15)
 
 ## Constructors
 
@@ -8,7 +8,7 @@ Defined in: packages/core/src/acme/http.ts:15
 
 > **new HttpChallengeHandler**(`config`, `logger`): `HttpChallengeHandler`
 
-Defined in: packages/core/src/acme/http.ts:20
+Defined in: [packages/core/src/acme/http.ts:20](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/http.ts#L20)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: packages/core/src/acme/http.ts:20
 
 > **calculateThumbprint**(`accountKey`): `string`
 
-Defined in: packages/core/src/acme/http.ts:72
+Defined in: [packages/core/src/acme/http.ts:72](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/http.ts#L72)
 
 Calculate account thumbprint
 
@@ -44,13 +44,13 @@ Calculate account thumbprint
 
 `string`
 
-***
+---
 
 ### createKeyAuthorization()
 
 > **createKeyAuthorization**(`token`, `accountThumbprint`): `string`
 
-Defined in: packages/core/src/acme/http.ts:65
+Defined in: [packages/core/src/acme/http.ts:65](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/http.ts#L65)
 
 Create key authorization for challenge
 
@@ -68,13 +68,13 @@ Create key authorization for challenge
 
 `string`
 
-***
+---
 
 ### getChallenge()
 
 > **getChallenge**(`token`): `string` \| `null`
 
-Defined in: packages/core/src/acme/http.ts:49
+Defined in: [packages/core/src/acme/http.ts:49](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/http.ts#L49)
 
 Get challenge response
 
@@ -88,13 +88,13 @@ Get challenge response
 
 `string` \| `null`
 
-***
+---
 
 ### storeChallenge()
 
 > **storeChallenge**(`token`, `keyAuthorization`): `Promise`\<`void`\>
 
-Defined in: packages/core/src/acme/http.ts:32
+Defined in: [packages/core/src/acme/http.ts:32](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/http.ts#L32)
 
 Store challenge response for HTTP-01 validation
 

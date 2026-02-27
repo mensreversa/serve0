@@ -1,6 +1,6 @@
 # Interface: DNSProvider
 
-Defined in: packages/core/src/acme/dns.ts:5
+Defined in: [packages/core/src/acme/dns.ts:5](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/dns.ts#L5)
 
 DNS Challenge Provider Interface
 
@@ -10,7 +10,7 @@ DNS Challenge Provider Interface
 
 > **name**: `string`
 
-Defined in: packages/core/src/acme/dns.ts:9
+Defined in: [packages/core/src/acme/dns.ts:9](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/dns.ts#L9)
 
 Provider name
 
@@ -20,7 +20,7 @@ Provider name
 
 > **createTxtRecord**(`domain`, `name`, `value`): `Promise`\<`void`\>
 
-Defined in: packages/core/src/acme/dns.ts:14
+Defined in: [packages/core/src/acme/dns.ts:14](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/dns.ts#L14)
 
 Create a TXT record for ACME DNS-01 challenge
 
@@ -42,13 +42,13 @@ Create a TXT record for ACME DNS-01 challenge
 
 `Promise`\<`void`\>
 
-***
+---
 
 ### deleteTxtRecord()
 
 > **deleteTxtRecord**(`domain`, `name`): `Promise`\<`void`\>
 
-Defined in: packages/core/src/acme/dns.ts:19
+Defined in: [packages/core/src/acme/dns.ts:19](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/dns.ts#L19)
 
 Delete a TXT record
 
@@ -66,13 +66,13 @@ Delete a TXT record
 
 `Promise`\<`void`\>
 
-***
+---
 
 ### hasTxtRecord()
 
 > **hasTxtRecord**(`domain`, `name`, `value`): `Promise`\<`boolean`\>
 
-Defined in: packages/core/src/acme/dns.ts:24
+Defined in: [packages/core/src/acme/dns.ts:24](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/dns.ts#L24)
 
 Check if a TXT record exists
 

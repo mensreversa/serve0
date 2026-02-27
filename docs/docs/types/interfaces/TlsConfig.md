@@ -1,6 +1,6 @@
 # Interface: TlsConfig
 
-Defined in: packages/core/src/types.ts:54
+Defined in: [packages/core/src/types.ts:54](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L54)
 
 ## Properties
 
@@ -8,36 +8,36 @@ Defined in: packages/core/src/types.ts:54
 
 > `optional` **cert**: `string`
 
-Defined in: packages/core/src/types.ts:59
+Defined in: [packages/core/src/types.ts:59](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L59)
 
-***
+---
 
 ### domains?
 
 > `optional` **domains**: `string`[]
 
-Defined in: packages/core/src/types.ts:56
+Defined in: [packages/core/src/types.ts:56](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L56)
 
-***
+---
 
 ### email?
 
 > `optional` **email**: `string`
 
-Defined in: packages/core/src/types.ts:55
+Defined in: [packages/core/src/types.ts:55](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L55)
 
-***
+---
 
 ### key?
 
 > `optional` **key**: `string`
 
-Defined in: packages/core/src/types.ts:58
+Defined in: [packages/core/src/types.ts:58](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L58)
 
-***
+---
 
 ### staging?
 
 > `optional` **staging**: `boolean`
 
-Defined in: packages/core/src/types.ts:57
+Defined in: [packages/core/src/types.ts:57](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L57)

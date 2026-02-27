@@ -1,6 +1,6 @@
 # Interface: ProxyPlugin
 
-Defined in: packages/core/src/types.ts:33
+Defined in: [packages/core/src/types.ts:33](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L33)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: packages/core/src/types.ts:33
 
 > **name**: `string`
 
-Defined in: packages/core/src/types.ts:34
+Defined in: [packages/core/src/types.ts:34](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L34)
 
 ## Methods
 
@@ -16,7 +16,7 @@ Defined in: packages/core/src/types.ts:34
 
 > `optional` **onRequest**(`req`, `ctx`): `Promise`\<`void` \| `ServerResponse`\<`IncomingMessage`\>\>
 
-Defined in: packages/core/src/types.ts:36
+Defined in: [packages/core/src/types.ts:36](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L36)
 
 #### Parameters
 
@@ -32,13 +32,13 @@ Defined in: packages/core/src/types.ts:36
 
 `Promise`\<`void` \| `ServerResponse`\<`IncomingMessage`\>\>
 
-***
+---
 
 ### setup()?
 
 > `optional` **setup**(`ctx`): `void` \| `Promise`\<`void`\>
 
-Defined in: packages/core/src/types.ts:35
+Defined in: [packages/core/src/types.ts:35](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L35)
 
 #### Parameters
 

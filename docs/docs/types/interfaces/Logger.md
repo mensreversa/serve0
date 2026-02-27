@@ -1,6 +1,6 @@
 # Interface: Logger
 
-Defined in: packages/core/src/types.ts:15
+Defined in: [packages/core/src/types.ts:15](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L15)
 
 ## Methods
 
@@ -8,7 +8,7 @@ Defined in: packages/core/src/types.ts:15
 
 > **debug**(`message`, `meta?`): `void`
 
-Defined in: packages/core/src/types.ts:19
+Defined in: [packages/core/src/types.ts:19](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L19)
 
 #### Parameters
 
@@ -24,13 +24,13 @@ Defined in: packages/core/src/types.ts:19
 
 `void`
 
-***
+---
 
 ### error()
 
 > **error**(`message`, `meta?`): `void`
 
-Defined in: packages/core/src/types.ts:18
+Defined in: [packages/core/src/types.ts:18](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L18)
 
 #### Parameters
 
@@ -46,13 +46,13 @@ Defined in: packages/core/src/types.ts:18
 
 `void`
 
-***
+---
 
 ### info()
 
 > **info**(`message`, `meta?`): `void`
 
-Defined in: packages/core/src/types.ts:16
+Defined in: [packages/core/src/types.ts:16](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L16)
 
 #### Parameters
 
@@ -68,13 +68,13 @@ Defined in: packages/core/src/types.ts:16
 
 `void`
 
-***
+---
 
 ### warn()
 
 > **warn**(`message`, `meta?`): `void`
 
-Defined in: packages/core/src/types.ts:17
+Defined in: [packages/core/src/types.ts:17](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L17)
 
 #### Parameters
 

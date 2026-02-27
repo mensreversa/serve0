@@ -1,6 +1,6 @@
 # Interface: WebSocketConnection
 
-Defined in: packages/core/src/servers/websocket.ts:15
+Defined in: [packages/core/src/servers/websocket.ts:16](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L16)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: packages/core/src/servers/websocket.ts:15
 
 > **readyState**: `number`
 
-Defined in: packages/core/src/servers/websocket.ts:21
+Defined in: [packages/core/src/servers/websocket.ts:22](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L22)
 
 ## Methods
 
@@ -16,7 +16,7 @@ Defined in: packages/core/src/servers/websocket.ts:21
 
 > `optional` **\_processFrameData**(`data`): `void`
 
-Defined in: packages/core/src/servers/websocket.ts:22
+Defined in: [packages/core/src/servers/websocket.ts:23](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L23)
 
 #### Parameters
 
@@ -28,13 +28,13 @@ Defined in: packages/core/src/servers/websocket.ts:22
 
 `void`
 
-***
+---
 
 ### close()
 
 > **close**(`code?`, `reason?`): `void`
 
-Defined in: packages/core/src/servers/websocket.ts:17
+Defined in: [packages/core/src/servers/websocket.ts:18](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L18)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: packages/core/src/servers/websocket.ts:17
 
 `void`
 
-***
+---
 
 ### on()
 
@@ -58,7 +58,7 @@ Defined in: packages/core/src/servers/websocket.ts:17
 
 > **on**(`event`, `handler`): `void`
 
-Defined in: packages/core/src/servers/websocket.ts:18
+Defined in: [packages/core/src/servers/websocket.ts:19](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L19)
 
 ##### Parameters
 
@@ -78,7 +78,7 @@ Defined in: packages/core/src/servers/websocket.ts:18
 
 > **on**(`event`, `handler`): `void`
 
-Defined in: packages/core/src/servers/websocket.ts:19
+Defined in: [packages/core/src/servers/websocket.ts:20](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L20)
 
 ##### Parameters
 
@@ -98,7 +98,7 @@ Defined in: packages/core/src/servers/websocket.ts:19
 
 > **on**(`event`, `handler`): `void`
 
-Defined in: packages/core/src/servers/websocket.ts:20
+Defined in: [packages/core/src/servers/websocket.ts:21](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L21)
 
 ##### Parameters
 
@@ -114,13 +114,13 @@ Defined in: packages/core/src/servers/websocket.ts:20
 
 `void`
 
-***
+---
 
 ### send()
 
 > **send**(`data`): `void`
 
-Defined in: packages/core/src/servers/websocket.ts:16
+Defined in: [packages/core/src/servers/websocket.ts:17](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/servers/websocket.ts#L17)
 
 #### Parameters
 

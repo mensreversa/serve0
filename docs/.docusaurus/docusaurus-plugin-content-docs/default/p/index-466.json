@@ -1,1 +1,173 @@
-{"version":{"pluginId":"default","version":"current","label":"Next","banner":null,"badge":false,"noIndex":false,"className":"docs-version-current","isLast":true,"docsSidebars":{"tutorialSidebar":[{"type":"link","href":"/","label":"Introduction","docId":"intro","unlisted":false},{"type":"link","href":"/usage","label":"Usage Guide","docId":"usage","unlisted":false},{"type":"link","href":"/architecture","label":"Architecture","docId":"architecture","unlisted":false},{"type":"category","label":"@serve0/core","collapsible":true,"collapsed":true,"items":[{"type":"category","label":"classes","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/classes/FileCertificateManager","label":"Class: FileCertificateManager","docId":"types/classes/FileCertificateManager","unlisted":false},{"type":"link","href":"/types/classes/HttpChallengeHandler","label":"Class: HttpChallengeHandler","docId":"types/classes/HttpChallengeHandler","unlisted":false},{"type":"link","href":"/types/classes/Serve0","label":"Class: Serve0","docId":"types/classes/Serve0","unlisted":false}]},{"type":"category","label":"functions","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/functions/createWebSocketHandler","label":"Function: createWebSocketHandler()","docId":"types/functions/createWebSocketHandler","unlisted":false},{"type":"link","href":"/types/functions/proxyWebSocket","label":"Function: proxyWebSocket()","docId":"types/functions/proxyWebSocket","unlisted":false},{"type":"link","href":"/types/functions/serve0","label":"Function: serve0()","docId":"types/functions/serve0","unlisted":false}]},{"type":"category","label":"interfaces","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/interfaces/CertificateManager","label":"Interface: CertificateManager","docId":"types/interfaces/CertificateManager","unlisted":false},{"type":"link","href":"/types/interfaces/DNSProvider","label":"Interface: DNSProvider","docId":"types/interfaces/DNSProvider","unlisted":false},{"type":"link","href":"/types/interfaces/Logger","label":"Interface: Logger","docId":"types/interfaces/Logger","unlisted":false},{"type":"link","href":"/types/interfaces/Metrics","label":"Interface: Metrics","docId":"types/interfaces/Metrics","unlisted":false},{"type":"link","href":"/types/interfaces/ProxyContext","label":"Interface: ProxyContext","docId":"types/interfaces/ProxyContext","unlisted":false},{"type":"link","href":"/types/interfaces/ProxyPlugin","label":"Interface: ProxyPlugin","docId":"types/interfaces/ProxyPlugin","unlisted":false},{"type":"link","href":"/types/interfaces/ProxyRouter","label":"Interface: ProxyRouter","docId":"types/interfaces/ProxyRouter","unlisted":false},{"type":"link","href":"/types/interfaces/RequestContext","label":"Interface: RequestContext","docId":"types/interfaces/RequestContext","unlisted":false},{"type":"link","href":"/types/interfaces/ServeOptions","label":"Interface: ServeOptions","docId":"types/interfaces/ServeOptions","unlisted":false},{"type":"link","href":"/types/interfaces/SiteConfig","label":"Interface: SiteConfig","docId":"types/interfaces/SiteConfig","unlisted":false},{"type":"link","href":"/types/interfaces/TlsConfig","label":"Interface: TlsConfig","docId":"types/interfaces/TlsConfig","unlisted":false},{"type":"link","href":"/types/interfaces/WebSocketConfig","label":"Interface: WebSocketConfig","docId":"types/interfaces/WebSocketConfig","unlisted":false},{"type":"link","href":"/types/interfaces/WebSocketConnection","label":"Interface: WebSocketConnection","docId":"types/interfaces/WebSocketConnection","unlisted":false},{"type":"link","href":"/types/interfaces/WebSocketHandler","label":"Interface: WebSocketHandler()","docId":"types/interfaces/WebSocketHandler","unlisted":false}]},{"type":"category","label":"type-aliases","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/type-aliases/Middleware","label":"Type Alias: Middleware()","docId":"types/type-aliases/Middleware","unlisted":false}]},{"type":"category","label":"variables","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/variables/WS_CLOSED","label":"Variable: WS\\_CLOSED","docId":"types/variables/WS_CLOSED","unlisted":false},{"type":"link","href":"/types/variables/WS_CLOSING","label":"Variable: WS\\_CLOSING","docId":"types/variables/WS_CLOSING","unlisted":false},{"type":"link","href":"/types/variables/WS_READY","label":"Variable: WS\\_READY","docId":"types/variables/WS_READY","unlisted":false}]}],"href":"/types/"}],"apiSidebar":[{"type":"category","label":"classes","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/classes/FileCertificateManager","label":"Class: FileCertificateManager","docId":"types/classes/FileCertificateManager","unlisted":false},{"type":"link","href":"/types/classes/HttpChallengeHandler","label":"Class: HttpChallengeHandler","docId":"types/classes/HttpChallengeHandler","unlisted":false},{"type":"link","href":"/types/classes/Serve0","label":"Class: Serve0","docId":"types/classes/Serve0","unlisted":false}]},{"type":"category","label":"functions","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/functions/createWebSocketHandler","label":"Function: createWebSocketHandler()","docId":"types/functions/createWebSocketHandler","unlisted":false},{"type":"link","href":"/types/functions/proxyWebSocket","label":"Function: proxyWebSocket()","docId":"types/functions/proxyWebSocket","unlisted":false},{"type":"link","href":"/types/functions/serve0","label":"Function: serve0()","docId":"types/functions/serve0","unlisted":false}]},{"type":"link","href":"/types/","label":"@serve0/core","docId":"types/index","unlisted":false},{"type":"category","label":"interfaces","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/interfaces/CertificateManager","label":"Interface: CertificateManager","docId":"types/interfaces/CertificateManager","unlisted":false},{"type":"link","href":"/types/interfaces/DNSProvider","label":"Interface: DNSProvider","docId":"types/interfaces/DNSProvider","unlisted":false},{"type":"link","href":"/types/interfaces/Logger","label":"Interface: Logger","docId":"types/interfaces/Logger","unlisted":false},{"type":"link","href":"/types/interfaces/Metrics","label":"Interface: Metrics","docId":"types/interfaces/Metrics","unlisted":false},{"type":"link","href":"/types/interfaces/ProxyContext","label":"Interface: ProxyContext","docId":"types/interfaces/ProxyContext","unlisted":false},{"type":"link","href":"/types/interfaces/ProxyPlugin","label":"Interface: ProxyPlugin","docId":"types/interfaces/ProxyPlugin","unlisted":false},{"type":"link","href":"/types/interfaces/ProxyRouter","label":"Interface: ProxyRouter","docId":"types/interfaces/ProxyRouter","unlisted":false},{"type":"link","href":"/types/interfaces/RequestContext","label":"Interface: RequestContext","docId":"types/interfaces/RequestContext","unlisted":false},{"type":"link","href":"/types/interfaces/ServeOptions","label":"Interface: ServeOptions","docId":"types/interfaces/ServeOptions","unlisted":false},{"type":"link","href":"/types/interfaces/SiteConfig","label":"Interface: SiteConfig","docId":"types/interfaces/SiteConfig","unlisted":false},{"type":"link","href":"/types/interfaces/TlsConfig","label":"Interface: TlsConfig","docId":"types/interfaces/TlsConfig","unlisted":false},{"type":"link","href":"/types/interfaces/WebSocketConfig","label":"Interface: WebSocketConfig","docId":"types/interfaces/WebSocketConfig","unlisted":false},{"type":"link","href":"/types/interfaces/WebSocketConnection","label":"Interface: WebSocketConnection","docId":"types/interfaces/WebSocketConnection","unlisted":false},{"type":"link","href":"/types/interfaces/WebSocketHandler","label":"Interface: WebSocketHandler()","docId":"types/interfaces/WebSocketHandler","unlisted":false}]},{"type":"category","label":"type-aliases","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/type-aliases/Middleware","label":"Type Alias: Middleware()","docId":"types/type-aliases/Middleware","unlisted":false}]},{"type":"category","label":"variables","collapsible":true,"collapsed":true,"items":[{"type":"link","href":"/types/variables/WS_CLOSED","label":"Variable: WS\\_CLOSED","docId":"types/variables/WS_CLOSED","unlisted":false},{"type":"link","href":"/types/variables/WS_CLOSING","label":"Variable: WS\\_CLOSING","docId":"types/variables/WS_CLOSING","unlisted":false},{"type":"link","href":"/types/variables/WS_READY","label":"Variable: WS\\_READY","docId":"types/variables/WS_READY","unlisted":false}]}]},"docs":{"architecture":{"id":"architecture","title":"Architecture","description":"Mount0 uses FUSE (Filesystem in Userspace) bindings to intercept filesystem calls and handle them in user space.","sidebar":"tutorialSidebar"},"intro":{"id":"intro","title":"Introduction","description":"Serve0 is a programmable edge gateway and reverse proxy designed for modern microservices architectures.","sidebar":"tutorialSidebar"},"types/classes/FileCertificateManager":{"id":"types/classes/FileCertificateManager","title":"Class: FileCertificateManager","description":"Defined in21","sidebar":"apiSidebar"},"types/classes/HttpChallengeHandler":{"id":"types/classes/HttpChallengeHandler","title":"Class: HttpChallengeHandler","description":"Defined in15","sidebar":"apiSidebar"},"types/classes/Serve0":{"id":"types/classes/Serve0","title":"Class: Serve0","description":"Defined in18","sidebar":"apiSidebar"},"types/functions/createWebSocketHandler":{"id":"types/functions/createWebSocketHandler","title":"Function: createWebSocketHandler()","description":"createWebSocketHandler(handler): (req, socket, head) => Promise\\","sidebar":"apiSidebar"},"types/functions/proxyWebSocket":{"id":"types/functions/proxyWebSocket","title":"Function: proxyWebSocket()","description":"proxyWebSocket(req, socket, head, target, config?): Promise\\","sidebar":"apiSidebar"},"types/functions/serve0":{"id":"types/functions/serve0","title":"Function: serve0()","description":"serve0(): Serve0","sidebar":"apiSidebar"},"types/index":{"id":"types/index","title":"@serve0/core","description":"Classes","sidebar":"apiSidebar"},"types/interfaces/CertificateManager":{"id":"types/interfaces/CertificateManager","title":"Interface: CertificateManager","description":"Defined in15","sidebar":"apiSidebar"},"types/interfaces/DNSProvider":{"id":"types/interfaces/DNSProvider","title":"Interface: DNSProvider","description":"Defined in5","sidebar":"apiSidebar"},"types/interfaces/Logger":{"id":"types/interfaces/Logger","title":"Interface: Logger","description":"Defined in15","sidebar":"apiSidebar"},"types/interfaces/Metrics":{"id":"types/interfaces/Metrics","title":"Interface: Metrics","description":"Defined in22","sidebar":"apiSidebar"},"types/interfaces/ProxyContext":{"id":"types/interfaces/ProxyContext","title":"Interface: ProxyContext","description":"Defined in28","sidebar":"apiSidebar"},"types/interfaces/ProxyPlugin":{"id":"types/interfaces/ProxyPlugin","title":"Interface: ProxyPlugin","description":"Defined in33","sidebar":"apiSidebar"},"types/interfaces/ProxyRouter":{"id":"types/interfaces/ProxyRouter","title":"Interface: ProxyRouter","description":"Defined in39","sidebar":"apiSidebar"},"types/interfaces/RequestContext":{"id":"types/interfaces/RequestContext","title":"Interface: RequestContext","description":"Defined in4","sidebar":"apiSidebar"},"types/interfaces/ServeOptions":{"id":"types/interfaces/ServeOptions","title":"Interface: ServeOptions","description":"Defined in9","sidebar":"apiSidebar"},"types/interfaces/SiteConfig":{"id":"types/interfaces/SiteConfig","title":"Interface: SiteConfig","description":"Defined in43","sidebar":"apiSidebar"},"types/interfaces/TlsConfig":{"id":"types/interfaces/TlsConfig","title":"Interface: TlsConfig","description":"Defined in54","sidebar":"apiSidebar"},"types/interfaces/WebSocketConfig":{"id":"types/interfaces/WebSocketConfig","title":"Interface: WebSocketConfig","description":"Defined in6","sidebar":"apiSidebar"},"types/interfaces/WebSocketConnection":{"id":"types/interfaces/WebSocketConnection","title":"Interface: WebSocketConnection","description":"Defined in15","sidebar":"apiSidebar"},"types/interfaces/WebSocketHandler":{"id":"types/interfaces/WebSocketHandler","title":"Interface: WebSocketHandler()","description":"Defined in11","sidebar":"apiSidebar"},"types/type-aliases/Middleware":{"id":"types/type-aliases/Middleware","title":"Type Alias: Middleware()","description":"Middleware = (ctx, next) => Promise\\","sidebar":"apiSidebar"},"types/variables/WS_CLOSED":{"id":"types/variables/WS_CLOSED","title":"Variable: WS\\_CLOSED","description":"const WS\\_CLOSED: 3 = 3","sidebar":"apiSidebar"},"types/variables/WS_CLOSING":{"id":"types/variables/WS_CLOSING","title":"Variable: WS\\_CLOSING","description":"const WS\\_CLOSING: 2 = 2","sidebar":"apiSidebar"},"types/variables/WS_READY":{"id":"types/variables/WS_READY","title":"Variable: WS\\_READY","description":"const WS\\_READY: 1 = 1","sidebar":"apiSidebar"},"usage":{"id":"usage","title":"Usage Guide","description":"Installation","sidebar":"tutorialSidebar"}}}}
+{
+  "version": {
+    "pluginId": "default",
+    "version": "current",
+    "label": "Next",
+    "banner": null,
+    "badge": false,
+    "noIndex": false,
+    "className": "docs-version-current",
+    "isLast": true,
+    "docsSidebars": {
+      "tutorialSidebar": [
+        { "type": "link", "href": "/", "label": "Introduction", "docId": "intro", "unlisted": false },
+        { "type": "link", "href": "/usage", "label": "Usage Guide", "docId": "usage", "unlisted": false },
+        { "type": "link", "href": "/architecture", "label": "Architecture", "docId": "architecture", "unlisted": false },
+        {
+          "type": "category",
+          "label": "@serve0/core",
+          "collapsible": true,
+          "collapsed": true,
+          "items": [
+            {
+              "type": "category",
+              "label": "classes",
+              "collapsible": true,
+              "collapsed": true,
+              "items": [
+                { "type": "link", "href": "/types/classes/FileCertificateManager", "label": "Class: FileCertificateManager", "docId": "types/classes/FileCertificateManager", "unlisted": false },
+                { "type": "link", "href": "/types/classes/HttpChallengeHandler", "label": "Class: HttpChallengeHandler", "docId": "types/classes/HttpChallengeHandler", "unlisted": false },
+                { "type": "link", "href": "/types/classes/Serve0", "label": "Class: Serve0", "docId": "types/classes/Serve0", "unlisted": false }
+              ]
+            },
+            {
+              "type": "category",
+              "label": "functions",
+              "collapsible": true,
+              "collapsed": true,
+              "items": [
+                { "type": "link", "href": "/types/functions/createWebSocketHandler", "label": "Function: createWebSocketHandler()", "docId": "types/functions/createWebSocketHandler", "unlisted": false },
+                { "type": "link", "href": "/types/functions/proxyWebSocket", "label": "Function: proxyWebSocket()", "docId": "types/functions/proxyWebSocket", "unlisted": false },
+                { "type": "link", "href": "/types/functions/serve0", "label": "Function: serve0()", "docId": "types/functions/serve0", "unlisted": false }
+              ]
+            },
+            {
+              "type": "category",
+              "label": "interfaces",
+              "collapsible": true,
+              "collapsed": true,
+              "items": [
+                { "type": "link", "href": "/types/interfaces/CertificateManager", "label": "Interface: CertificateManager", "docId": "types/interfaces/CertificateManager", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/DNSProvider", "label": "Interface: DNSProvider", "docId": "types/interfaces/DNSProvider", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/Logger", "label": "Interface: Logger", "docId": "types/interfaces/Logger", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/Metrics", "label": "Interface: Metrics", "docId": "types/interfaces/Metrics", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/ProxyContext", "label": "Interface: ProxyContext", "docId": "types/interfaces/ProxyContext", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/ProxyPlugin", "label": "Interface: ProxyPlugin", "docId": "types/interfaces/ProxyPlugin", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/ProxyRouter", "label": "Interface: ProxyRouter", "docId": "types/interfaces/ProxyRouter", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/RequestContext", "label": "Interface: RequestContext", "docId": "types/interfaces/RequestContext", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/ServeOptions", "label": "Interface: ServeOptions", "docId": "types/interfaces/ServeOptions", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/SiteConfig", "label": "Interface: SiteConfig", "docId": "types/interfaces/SiteConfig", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/TlsConfig", "label": "Interface: TlsConfig", "docId": "types/interfaces/TlsConfig", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/WebSocketConfig", "label": "Interface: WebSocketConfig", "docId": "types/interfaces/WebSocketConfig", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/WebSocketConnection", "label": "Interface: WebSocketConnection", "docId": "types/interfaces/WebSocketConnection", "unlisted": false },
+                { "type": "link", "href": "/types/interfaces/WebSocketHandler", "label": "Interface: WebSocketHandler()", "docId": "types/interfaces/WebSocketHandler", "unlisted": false }
+              ]
+            },
+            { "type": "category", "label": "type-aliases", "collapsible": true, "collapsed": true, "items": [{ "type": "link", "href": "/types/type-aliases/Middleware", "label": "Type Alias: Middleware()", "docId": "types/type-aliases/Middleware", "unlisted": false }] },
+            {
+              "type": "category",
+              "label": "variables",
+              "collapsible": true,
+              "collapsed": true,
+              "items": [
+                { "type": "link", "href": "/types/variables/WS_CLOSED", "label": "Variable: WS\\_CLOSED", "docId": "types/variables/WS_CLOSED", "unlisted": false },
+                { "type": "link", "href": "/types/variables/WS_CLOSING", "label": "Variable: WS\\_CLOSING", "docId": "types/variables/WS_CLOSING", "unlisted": false },
+                { "type": "link", "href": "/types/variables/WS_READY", "label": "Variable: WS\\_READY", "docId": "types/variables/WS_READY", "unlisted": false }
+              ]
+            }
+          ],
+          "href": "/types/"
+        }
+      ],
+      "apiSidebar": [
+        {
+          "type": "category",
+          "label": "classes",
+          "collapsible": true,
+          "collapsed": true,
+          "items": [
+            { "type": "link", "href": "/types/classes/FileCertificateManager", "label": "Class: FileCertificateManager", "docId": "types/classes/FileCertificateManager", "unlisted": false },
+            { "type": "link", "href": "/types/classes/HttpChallengeHandler", "label": "Class: HttpChallengeHandler", "docId": "types/classes/HttpChallengeHandler", "unlisted": false },
+            { "type": "link", "href": "/types/classes/Serve0", "label": "Class: Serve0", "docId": "types/classes/Serve0", "unlisted": false }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "functions",
+          "collapsible": true,
+          "collapsed": true,
+          "items": [
+            { "type": "link", "href": "/types/functions/createWebSocketHandler", "label": "Function: createWebSocketHandler()", "docId": "types/functions/createWebSocketHandler", "unlisted": false },
+            { "type": "link", "href": "/types/functions/proxyWebSocket", "label": "Function: proxyWebSocket()", "docId": "types/functions/proxyWebSocket", "unlisted": false },
+            { "type": "link", "href": "/types/functions/serve0", "label": "Function: serve0()", "docId": "types/functions/serve0", "unlisted": false }
+          ]
+        },
+        { "type": "link", "href": "/types/", "label": "@serve0/core", "docId": "types/index", "unlisted": false },
+        {
+          "type": "category",
+          "label": "interfaces",
+          "collapsible": true,
+          "collapsed": true,
+          "items": [
+            { "type": "link", "href": "/types/interfaces/CertificateManager", "label": "Interface: CertificateManager", "docId": "types/interfaces/CertificateManager", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/DNSProvider", "label": "Interface: DNSProvider", "docId": "types/interfaces/DNSProvider", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/Logger", "label": "Interface: Logger", "docId": "types/interfaces/Logger", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/Metrics", "label": "Interface: Metrics", "docId": "types/interfaces/Metrics", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/ProxyContext", "label": "Interface: ProxyContext", "docId": "types/interfaces/ProxyContext", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/ProxyPlugin", "label": "Interface: ProxyPlugin", "docId": "types/interfaces/ProxyPlugin", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/ProxyRouter", "label": "Interface: ProxyRouter", "docId": "types/interfaces/ProxyRouter", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/RequestContext", "label": "Interface: RequestContext", "docId": "types/interfaces/RequestContext", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/ServeOptions", "label": "Interface: ServeOptions", "docId": "types/interfaces/ServeOptions", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/SiteConfig", "label": "Interface: SiteConfig", "docId": "types/interfaces/SiteConfig", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/TlsConfig", "label": "Interface: TlsConfig", "docId": "types/interfaces/TlsConfig", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/WebSocketConfig", "label": "Interface: WebSocketConfig", "docId": "types/interfaces/WebSocketConfig", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/WebSocketConnection", "label": "Interface: WebSocketConnection", "docId": "types/interfaces/WebSocketConnection", "unlisted": false },
+            { "type": "link", "href": "/types/interfaces/WebSocketHandler", "label": "Interface: WebSocketHandler()", "docId": "types/interfaces/WebSocketHandler", "unlisted": false }
+          ]
+        },
+        { "type": "category", "label": "type-aliases", "collapsible": true, "collapsed": true, "items": [{ "type": "link", "href": "/types/type-aliases/Middleware", "label": "Type Alias: Middleware()", "docId": "types/type-aliases/Middleware", "unlisted": false }] },
+        {
+          "type": "category",
+          "label": "variables",
+          "collapsible": true,
+          "collapsed": true,
+          "items": [
+            { "type": "link", "href": "/types/variables/WS_CLOSED", "label": "Variable: WS\\_CLOSED", "docId": "types/variables/WS_CLOSED", "unlisted": false },
+            { "type": "link", "href": "/types/variables/WS_CLOSING", "label": "Variable: WS\\_CLOSING", "docId": "types/variables/WS_CLOSING", "unlisted": false },
+            { "type": "link", "href": "/types/variables/WS_READY", "label": "Variable: WS\\_READY", "docId": "types/variables/WS_READY", "unlisted": false }
+          ]
+        }
+      ]
+    },
+    "docs": {
+      "architecture": { "id": "architecture", "title": "Architecture", "description": "Mount0 uses FUSE (Filesystem in Userspace) bindings to intercept filesystem calls and handle them in user space.", "sidebar": "tutorialSidebar" },
+      "intro": { "id": "intro", "title": "Introduction", "description": "Serve0 is a programmable edge gateway and reverse proxy designed for modern microservices architectures.", "sidebar": "tutorialSidebar" },
+      "types/classes/FileCertificateManager": { "id": "types/classes/FileCertificateManager", "title": "Class: FileCertificateManager", "description": "Defined in21", "sidebar": "apiSidebar" },
+      "types/classes/HttpChallengeHandler": { "id": "types/classes/HttpChallengeHandler", "title": "Class: HttpChallengeHandler", "description": "Defined in15", "sidebar": "apiSidebar" },
+      "types/classes/Serve0": { "id": "types/classes/Serve0", "title": "Class: Serve0", "description": "Defined in18", "sidebar": "apiSidebar" },
+      "types/functions/createWebSocketHandler": { "id": "types/functions/createWebSocketHandler", "title": "Function: createWebSocketHandler()", "description": "createWebSocketHandler(handler): (req, socket, head) => Promise\\", "sidebar": "apiSidebar" },
+      "types/functions/proxyWebSocket": { "id": "types/functions/proxyWebSocket", "title": "Function: proxyWebSocket()", "description": "proxyWebSocket(req, socket, head, target, config?): Promise\\", "sidebar": "apiSidebar" },
+      "types/functions/serve0": { "id": "types/functions/serve0", "title": "Function: serve0()", "description": "serve0(): Serve0", "sidebar": "apiSidebar" },
+      "types/index": { "id": "types/index", "title": "@serve0/core", "description": "Classes", "sidebar": "apiSidebar" },
+      "types/interfaces/CertificateManager": { "id": "types/interfaces/CertificateManager", "title": "Interface: CertificateManager", "description": "Defined in15", "sidebar": "apiSidebar" },
+      "types/interfaces/DNSProvider": { "id": "types/interfaces/DNSProvider", "title": "Interface: DNSProvider", "description": "Defined in5", "sidebar": "apiSidebar" },
+      "types/interfaces/Logger": { "id": "types/interfaces/Logger", "title": "Interface: Logger", "description": "Defined in15", "sidebar": "apiSidebar" },
+      "types/interfaces/Metrics": { "id": "types/interfaces/Metrics", "title": "Interface: Metrics", "description": "Defined in22", "sidebar": "apiSidebar" },
+      "types/interfaces/ProxyContext": { "id": "types/interfaces/ProxyContext", "title": "Interface: ProxyContext", "description": "Defined in28", "sidebar": "apiSidebar" },
+      "types/interfaces/ProxyPlugin": { "id": "types/interfaces/ProxyPlugin", "title": "Interface: ProxyPlugin", "description": "Defined in33", "sidebar": "apiSidebar" },
+      "types/interfaces/ProxyRouter": { "id": "types/interfaces/ProxyRouter", "title": "Interface: ProxyRouter", "description": "Defined in39", "sidebar": "apiSidebar" },
+      "types/interfaces/RequestContext": { "id": "types/interfaces/RequestContext", "title": "Interface: RequestContext", "description": "Defined in4", "sidebar": "apiSidebar" },
+      "types/interfaces/ServeOptions": { "id": "types/interfaces/ServeOptions", "title": "Interface: ServeOptions", "description": "Defined in9", "sidebar": "apiSidebar" },
+      "types/interfaces/SiteConfig": { "id": "types/interfaces/SiteConfig", "title": "Interface: SiteConfig", "description": "Defined in43", "sidebar": "apiSidebar" },
+      "types/interfaces/TlsConfig": { "id": "types/interfaces/TlsConfig", "title": "Interface: TlsConfig", "description": "Defined in54", "sidebar": "apiSidebar" },
+      "types/interfaces/WebSocketConfig": { "id": "types/interfaces/WebSocketConfig", "title": "Interface: WebSocketConfig", "description": "Defined in7", "sidebar": "apiSidebar" },
+      "types/interfaces/WebSocketConnection": { "id": "types/interfaces/WebSocketConnection", "title": "Interface: WebSocketConnection", "description": "Defined in16", "sidebar": "apiSidebar" },
+      "types/interfaces/WebSocketHandler": { "id": "types/interfaces/WebSocketHandler", "title": "Interface: WebSocketHandler()", "description": "Defined in12", "sidebar": "apiSidebar" },
+      "types/type-aliases/Middleware": { "id": "types/type-aliases/Middleware", "title": "Type Alias: Middleware()", "description": "Middleware = (ctx, next) => Promise\\", "sidebar": "apiSidebar" },
+      "types/variables/WS_CLOSED": { "id": "types/variables/WS_CLOSED", "title": "Variable: WS\\_CLOSED", "description": "const WS\\_CLOSED: 3 = 3", "sidebar": "apiSidebar" },
+      "types/variables/WS_CLOSING": { "id": "types/variables/WS_CLOSING", "title": "Variable: WS\\_CLOSING", "description": "const WS\\_CLOSING: 2 = 2", "sidebar": "apiSidebar" },
+      "types/variables/WS_READY": { "id": "types/variables/WS_READY", "title": "Variable: WS\\_READY", "description": "const WS\\_READY: 1 = 1", "sidebar": "apiSidebar" },
+      "usage": { "id": "usage", "title": "Usage Guide", "description": "Installation", "sidebar": "tutorialSidebar" }
+    }
+  }
+}
