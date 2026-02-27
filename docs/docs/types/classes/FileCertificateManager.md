@@ -1,6 +1,6 @@
 # Class: FileCertificateManager
 
-Defined in: [packages/core/src/acme/tls.ts:21](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/tls.ts#L21)
+Defined in: [packages/core/src/acme/tls.ts:21](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L21)
 
 ## Implements
 
@@ -12,7 +12,7 @@ Defined in: [packages/core/src/acme/tls.ts:21](https://github.com/mensreversa/se
 
 > **new FileCertificateManager**(`certDir`, `logger`): `FileCertificateManager`
 
-Defined in: [packages/core/src/acme/tls.ts:25](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/tls.ts#L25)
+Defined in: [packages/core/src/acme/tls.ts:25](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L25)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [packages/core/src/acme/tls.ts:25](https://github.com/mensreversa/se
 
 > **isCertificateValid**(`cert`): `boolean`
 
-Defined in: [packages/core/src/acme/tls.ts:63](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/tls.ts#L63)
+Defined in: [packages/core/src/acme/tls.ts:63](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L63)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [packages/core/src/acme/tls.ts:63](https://github.com/mensreversa/se
 
 > **loadCertificate**(`domain`): `Certificate` \| `null`
 
-Defined in: [packages/core/src/acme/tls.ts:44](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/tls.ts#L44)
+Defined in: [packages/core/src/acme/tls.ts:44](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L44)
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [packages/core/src/acme/tls.ts:44](https://github.com/mensreversa/se
 
 > **saveCertificate**(`domain`, `cert`): `void`
 
-Defined in: [packages/core/src/acme/tls.ts:34](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/acme/tls.ts#L34)
+Defined in: [packages/core/src/acme/tls.ts:34](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L34)
 
 #### Parameters
 

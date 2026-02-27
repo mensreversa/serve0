@@ -1,6 +1,6 @@
 # Interface: RequestContext
 
-Defined in: [packages/core/src/types.ts:4](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L4)
+Defined in: [packages/core/src/types.ts:4](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L4)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:4](https://github.com/mensreversa/serve0
 
 > **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [packages/core/src/types.ts:9](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L9)
+Defined in: [packages/core/src/types.ts:9](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L9)
 
 ---
 
@@ -16,7 +16,7 @@ Defined in: [packages/core/src/types.ts:9](https://github.com/mensreversa/serve0
 
 > **method**: `string`
 
-Defined in: [packages/core/src/types.ts:8](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L8)
+Defined in: [packages/core/src/types.ts:8](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L8)
 
 ---
 
@@ -24,7 +24,7 @@ Defined in: [packages/core/src/types.ts:8](https://github.com/mensreversa/serve0
 
 > **req**: `IncomingMessage`
 
-Defined in: [packages/core/src/types.ts:5](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L5)
+Defined in: [packages/core/src/types.ts:5](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L5)
 
 ---
 
@@ -32,7 +32,7 @@ Defined in: [packages/core/src/types.ts:5](https://github.com/mensreversa/serve0
 
 > **res**: `ServerResponse`
 
-Defined in: [packages/core/src/types.ts:6](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L6)
+Defined in: [packages/core/src/types.ts:6](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L6)
 
 ---
 
@@ -40,7 +40,7 @@ Defined in: [packages/core/src/types.ts:6](https://github.com/mensreversa/serve0
 
 > **startTime**: `number`
 
-Defined in: [packages/core/src/types.ts:10](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L10)
+Defined in: [packages/core/src/types.ts:10](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L10)
 
 ---
 
@@ -48,4 +48,4 @@ Defined in: [packages/core/src/types.ts:10](https://github.com/mensreversa/serve
 
 > **url**: `URL`
 
-Defined in: [packages/core/src/types.ts:7](https://github.com/mensreversa/serve0/blob/d5c2e52f985b420a459ee24f7e388ef73861e0b3/packages/core/src/types.ts#L7)
+Defined in: [packages/core/src/types.ts:7](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L7)
