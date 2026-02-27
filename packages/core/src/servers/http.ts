@@ -2,6 +2,7 @@ import { request as httpRequest, IncomingMessage, ServerResponse } from "http";
 import { request as httpsRequest } from "https";
 import { pipeline } from "stream";
 import { Middleware, ProxyContext, RequestContext, SiteConfig } from "../types.js";
+import { stripHopByHopHeaders } from "../utils/headers.js";
 
 export function findMatchingSite(req: IncomingMessage, sites: SiteConfig[]): SiteConfig | null {
   const host = req.headers.host;
@@ -40,16 +41,20 @@ export async function proxyRequest(ctx: RequestContext, target: string): Promise
   const targetUrl = new URL(target);
   const requestFn = targetUrl.protocol === "https:" ? httpsRequest : httpRequest;
 
+  const headers = stripHopByHopHeaders(ctx.headers);
+  headers.host = targetUrl.host;
+
   const proxyReq = requestFn(
     {
       hostname: targetUrl.hostname,
       port: targetUrl.port || (targetUrl.protocol === "https:" ? 443 : 80),
       path: ctx.url.pathname + ctx.url.search,
       method: req.method,
-      headers: { ...ctx.headers, host: targetUrl.host },
+      headers,
     },
     (proxyRes) => {
-      Object.entries(proxyRes.headers).forEach(([key, value]) => {
+      const responseHeaders = stripHopByHopHeaders(proxyRes.headers);
+      Object.entries(responseHeaders).forEach(([key, value]) => {
         if (value) res.setHeader(key, value);
       });
       res.statusCode = proxyRes.statusCode || 200;

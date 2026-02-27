@@ -1,6 +1,6 @@
 # Interface: WebSocketConfig
 
-Defined in: [packages/core/src/servers/websocket.ts:6](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/servers/websocket.ts#L6)
+Defined in: packages/core/src/servers/websocket.ts:6
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/servers/websocket.ts:6](https://github.com/mensre
 
 > `optional` **headers**: `Record`\<`string`, `string`\>
 
-Defined in: [packages/core/src/servers/websocket.ts:8](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/servers/websocket.ts#L8)
+Defined in: packages/core/src/servers/websocket.ts:8
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [packages/core/src/servers/websocket.ts:8](https://github.com/mensre
 
 > `optional` **subprotocols**: `string`[]
 
-Defined in: [packages/core/src/servers/websocket.ts:7](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/servers/websocket.ts#L7)
+Defined in: packages/core/src/servers/websocket.ts:7

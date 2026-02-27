@@ -1,6 +1,6 @@
 # Interface: ProxyRouter
 
-Defined in: [packages/core/src/types.ts:39](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L39)
+Defined in: packages/core/src/types.ts:39
 
 ## Methods
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:39](https://github.com/mensreversa/serve
 
 > **getTarget**(`targets`): `string` \| `null`
 
-Defined in: [packages/core/src/types.ts:40](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L40)
+Defined in: packages/core/src/types.ts:40
 
 #### Parameters
 

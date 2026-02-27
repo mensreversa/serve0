@@ -13,16 +13,46 @@ export class CloudflareProvider implements DNSProvider {
     this.config = config;
   }
 
-  async createTxtRecord(_domain: string, _name: string, _value: string): Promise<void> {
-    // Minimal implementation - in production, use Cloudflare API
-    throw new Error("CloudflareProvider not implemented");
+  private async fetchCF(endpoint: string, method: string = "GET", body?: unknown) {
+    if (!this.config.zoneId) throw new Error("Cloudflare zoneId is required");
+    const res = await fetch(`https://api.cloudflare.com/client/v4/zones/${this.config.zoneId}${endpoint}`, {
+      method,
+      headers: {
+        Authorization: `Bearer ${this.config.apiToken}`,
+        "Content-Type": "application/json",
+      },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    const data = (await res.json()) as { success: boolean; errors: unknown[]; result: Record<string, unknown>[] };
+    if (!res.ok || !data.success) {
+      throw new Error(`Cloudflare API error: ${JSON.stringify(data.errors)}`);
+    }
+    return data;
   }
 
-  async deleteTxtRecord(_domain: string, _name: string): Promise<void> {
-    throw new Error("CloudflareProvider not implemented");
+  async createTxtRecord(domain: string, name: string, value: string): Promise<void> {
+    await this.fetchCF(`/dns_records`, "POST", {
+      type: "TXT",
+      name: name,
+      content: value,
+      ttl: 60,
+    });
   }
 
-  async hasTxtRecord(_domain: string, _name: string, _value: string): Promise<boolean> {
-    throw new Error("CloudflareProvider not implemented");
+  async deleteTxtRecord(domain: string, name: string): Promise<void> {
+    const records = await this.fetchCF(`/dns_records?type=TXT&name=${name}`);
+    for (const record of records.result || []) {
+      await this.fetchCF(`/dns_records/${record.id}`, "DELETE");
+    }
+  }
+
+  async hasTxtRecord(domain: string, name: string, value: string): Promise<boolean> {
+    const records = await this.fetchCF(`/dns_records?type=TXT&name=${name}`);
+    for (const record of records.result || []) {
+      if (record.content === value || record.content === `"${value}"`) {
+        return true;
+      }
+    }
+    return false;
   }
 }

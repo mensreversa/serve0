@@ -82,7 +82,7 @@ export class Serve0 {
           try {
             socket.destroy();
           } catch {
-            // Ignore
+            // Socket already destroyed
           }
         }
       });
@@ -165,7 +165,7 @@ export class Serve0 {
       try {
         socket.destroy();
       } catch {
-        // Ignore
+        // Socket already destroyed
       }
     }
   }

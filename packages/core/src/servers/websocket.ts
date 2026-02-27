@@ -2,6 +2,7 @@ import { createHash } from "crypto";
 import { request as httpRequest, IncomingMessage } from "http";
 import { request as httpsRequest } from "https";
 import { Socket } from "net";
+import { stripHopByHopHeaders } from "../utils/headers.js";
 
 export interface WebSocketConfig {
   subprotocols?: string[];
@@ -36,12 +37,10 @@ export async function proxyWebSocket(req: IncomingMessage, socket: Socket, head:
   const requestFn = isTls ? httpsRequest : httpRequest;
 
   // Prepare headers for upgrade request
-  const headers: Record<string, string | string[]> = {
-    ...req.headers,
-    host: targetUrl.host,
-    connection: "Upgrade",
-    upgrade: "websocket",
-  };
+  const headers = stripHopByHopHeaders(req.headers);
+  headers.host = targetUrl.host;
+  headers.connection = "Upgrade";
+  headers.upgrade = "websocket";
 
   // Add subprotocols if specified
   if (config?.subprotocols && config.subprotocols.length > 0) {
@@ -115,7 +114,7 @@ export async function proxyWebSocket(req: IncomingMessage, socket: Socket, head:
         proxySocket.destroy();
         socket.destroy();
       } catch {
-        // Ignore
+        // Socket already closed
       }
     };
 
@@ -131,7 +130,7 @@ export async function proxyWebSocket(req: IncomingMessage, socket: Socket, head:
       try {
         socket.destroy();
       } catch {
-        // Ignore
+        // Socket already closed
       }
     }
   });
@@ -191,7 +190,7 @@ export function createWebSocketHandler(handler: WebSocketHandler) {
       try {
         socket.destroy();
       } catch {
-        // Ignore errors during socket destruction
+        // Socket already closed
       }
     }
   };
@@ -218,6 +217,7 @@ function createWebSocketConnection(socket: Socket, _key: string, _protocol?: str
       const opcode = frameBuffer[0] & 0x0f;
       const masked = (frameBuffer[1] & 0x80) !== 0;
       let payloadLength = frameBuffer[1] & 0x7f;
+      const MAX_PAYLOAD_SIZE = 64 * 1024 * 1024; // 64MB
 
       let headerLength = 2;
       if (payloadLength === 126) {
@@ -228,6 +228,11 @@ function createWebSocketConnection(socket: Socket, _key: string, _protocol?: str
         if (frameBuffer.length < 10) return;
         payloadLength = Number(frameBuffer.readBigUInt64BE(2));
         headerLength = 10;
+      }
+
+      if (payloadLength > MAX_PAYLOAD_SIZE) {
+        socket.destroy();
+        return;
       }
 
       const maskKey = masked ? 4 : 0;

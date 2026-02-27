@@ -1,6 +1,6 @@
 # Interface: ProxyContext
 
-Defined in: [packages/core/src/types.ts:28](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L28)
+Defined in: packages/core/src/types.ts:28
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:28](https://github.com/mensreversa/serve
 
 > **plugins**: [`ProxyPlugin`](ProxyPlugin.md)[]
 
-Defined in: [packages/core/src/types.ts:30](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L30)
+Defined in: packages/core/src/types.ts:30
 
 ***
 
@@ -16,4 +16,4 @@ Defined in: [packages/core/src/types.ts:30](https://github.com/mensreversa/serve
 
 > **sites**: [`SiteConfig`](SiteConfig.md)[]
 
-Defined in: [packages/core/src/types.ts:29](https://github.com/mensreversa/serve0/blob/f173cc55cf74a637be3e2f58bb346d73c9fa4ef9/packages/core/src/types.ts#L29)
+Defined in: packages/core/src/types.ts:29

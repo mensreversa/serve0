@@ -15,6 +15,16 @@ export class RateLimitPlugin implements ProxyPlugin {
   constructor(config: RateLimitConfig = {}) {
     this.windowMs = config.windowMs || 60000;
     this.maxRequests = config.maxRequests || 100;
+
+    // Cleanup expired entries every windowMs
+    setInterval(() => {
+      const now = Date.now();
+      for (const [ip, data] of this.requestCounts.entries()) {
+        if (now > data.resetTime) {
+          this.requestCounts.delete(ip);
+        }
+      }
+    }, this.windowMs).unref();
   }
 
   async onRequest(req: IncomingMessage, ctx: RequestContext): Promise<ServerResponse | void> {
@@ -38,7 +48,7 @@ export class RateLimitPlugin implements ProxyPlugin {
             retryAfter: Math.ceil((clientData.resetTime - now) / 1000),
           })
         );
-        return ctx.res as unknown as ServerResponse;
+        return ctx.res;
       }
     }
   }

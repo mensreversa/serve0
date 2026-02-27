@@ -2,8 +2,9 @@
  * TLS Certificate Management
  */
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
-import { join } from "path";
+import { X509Certificate } from "node:crypto";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { Logger } from "../types.js";
 
 export interface Certificate {
@@ -60,10 +61,17 @@ export class FileCertificateManager implements CertificateManager {
   }
 
   isCertificateValid(cert: Certificate): boolean {
-    // Simplified validation - in production, parse and check expiration
     try {
-      // Basic check: certificate should contain BEGIN CERTIFICATE
-      return cert.cert.includes("BEGIN CERTIFICATE") && cert.key.includes("BEGIN");
+      if (!cert.cert.includes("BEGIN CERTIFICATE") || !cert.key.includes("BEGIN")) return false;
+
+      const x509 = new X509Certificate(cert.cert);
+      const now = new Date();
+      const validTo = new Date(x509.validTo);
+      const validFrom = new Date(x509.validFrom);
+
+      // Return valid if current and not expiring within 30 days
+      const daysToExpiration = (validTo.getTime() - now.getTime()) / (1000 * 60 * 60 * 24);
+      return now >= validFrom && daysToExpiration > 30;
     } catch {
       return false;
     }

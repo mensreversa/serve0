@@ -27,6 +27,6 @@ export default [
     },
   },
   {
-    ignores: ["**/dist/**", "**/node_modules/**", "**/*.tsbuildinfo"],
+    ignores: ["**/dist/**", "**/bin/**", "**/node_modules/**", "**/*.tsbuildinfo"],
   },
 ];
