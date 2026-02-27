@@ -1,6 +1,6 @@
 # Interface: Metrics
 
-Defined in: [packages/core/src/types.ts:22](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L22)
+Defined in: [packages/core/src/types.ts:22](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/types.ts#L22)
 
 ## Methods
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/types.ts:22](https://github.com/mensreversa/serve
 
 > **gauge**(`name`, `value`, `tags?`): `void`
 
-Defined in: [packages/core/src/types.ts:25](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L25)
+Defined in: [packages/core/src/types.ts:25](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/types.ts#L25)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [packages/core/src/types.ts:25](https://github.com/mensreversa/serve
 
 > **histogram**(`name`, `value`, `tags?`): `void`
 
-Defined in: [packages/core/src/types.ts:24](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L24)
+Defined in: [packages/core/src/types.ts:24](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/types.ts#L24)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [packages/core/src/types.ts:24](https://github.com/mensreversa/serve
 
 > **increment**(`name`, `tags?`): `void`
 
-Defined in: [packages/core/src/types.ts:23](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L23)
+Defined in: [packages/core/src/types.ts:23](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/types.ts#L23)
 
 #### Parameters
 

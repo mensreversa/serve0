@@ -2,7 +2,7 @@
 
 > **Middleware** = (`ctx`, `next`) => `Promise`\<`void`\>
 
-Defined in: [packages/core/src/types.ts:13](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/types.ts#L13)
+Defined in: [packages/core/src/types.ts:13](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/types.ts#L13)
 
 ## Parameters
 

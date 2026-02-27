@@ -1,3 +1,5 @@
-npm run build
+# Build core packages
+npm run build:core
+# Run tests
 npm run test
 

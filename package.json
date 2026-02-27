@@ -17,6 +17,7 @@
     "install:examples": "npm install --prefix examples/simple && npm install --prefix examples/embed",
     "install:benchmark": "npm install --prefix benchmark",
     "build:packages": "npm run build --workspaces --if-present",
+    "build:core": "tsc -b tsconfig.json",
     "build": "npm run build:packages",
     "clean": "rm -rf packages/*/dist",
     "format": "prettier --write \"packages/**/*.{ts,tsx,js,json,md}\" \"website/**/*.{ts,tsx,js,json,md,html,css}\" \"slides/**/*.{ts,tsx,js,json,md,html,css}\" \"video/**/*.{ts,tsx,js,json,md,html,css}\" \"examples/**/*.{ts,tsx,js,json,md}\" \"infra/**/*.{ts,tsx,js,json,md}\" \"*.{md,json}\"",

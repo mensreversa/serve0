@@ -1,6 +1,6 @@
 # Interface: CertificateManager
 
-Defined in: [packages/core/src/acme/tls.ts:15](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L15)
+Defined in: [packages/core/src/acme/tls.ts:15](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/acme/tls.ts#L15)
 
 ## Methods
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/acme/tls.ts:15](https://github.com/mensreversa/se
 
 > **isCertificateValid**(`cert`): `boolean`
 
-Defined in: [packages/core/src/acme/tls.ts:18](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L18)
+Defined in: [packages/core/src/acme/tls.ts:18](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/acme/tls.ts#L18)
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [packages/core/src/acme/tls.ts:18](https://github.com/mensreversa/se
 
 > **loadCertificate**(`domain`): `Certificate` \| `null`
 
-Defined in: [packages/core/src/acme/tls.ts:17](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L17)
+Defined in: [packages/core/src/acme/tls.ts:17](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/acme/tls.ts#L17)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [packages/core/src/acme/tls.ts:17](https://github.com/mensreversa/se
 
 > **saveCertificate**(`domain`, `cert`): `void`
 
-Defined in: [packages/core/src/acme/tls.ts:16](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/acme/tls.ts#L16)
+Defined in: [packages/core/src/acme/tls.ts:16](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/acme/tls.ts#L16)
 
 #### Parameters
 

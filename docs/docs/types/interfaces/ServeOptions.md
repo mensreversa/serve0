@@ -1,6 +1,6 @@
 # Interface: ServeOptions
 
-Defined in: [packages/core/src/serve0.ts:9](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/serve0.ts#L9)
+Defined in: [packages/core/src/serve0.ts:9](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/serve0.ts#L9)
 
 ## Properties
 
@@ -8,7 +8,7 @@ Defined in: [packages/core/src/serve0.ts:9](https://github.com/mensreversa/serve
 
 > `optional` **cluster**: `object`
 
-Defined in: [packages/core/src/serve0.ts:12](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/serve0.ts#L12)
+Defined in: [packages/core/src/serve0.ts:12](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/serve0.ts#L12)
 
 #### enabled?
 
@@ -24,7 +24,7 @@ Defined in: [packages/core/src/serve0.ts:12](https://github.com/mensreversa/serv
 
 > `optional` **host**: `string`
 
-Defined in: [packages/core/src/serve0.ts:10](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/serve0.ts#L10)
+Defined in: [packages/core/src/serve0.ts:10](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/serve0.ts#L10)
 
 ---
 
@@ -32,4 +32,4 @@ Defined in: [packages/core/src/serve0.ts:10](https://github.com/mensreversa/serv
 
 > `optional` **http2**: `boolean`
 
-Defined in: [packages/core/src/serve0.ts:11](https://github.com/mensreversa/serve0/blob/b3a1995e427f854e983db32e16d1582509ccc4b9/packages/core/src/serve0.ts#L11)
+Defined in: [packages/core/src/serve0.ts:11](https://github.com/mensreversa/serve0/blob/7f4cb9d9f3e23f97b58819d743aecf666ed21dd5/packages/core/src/serve0.ts#L11)
